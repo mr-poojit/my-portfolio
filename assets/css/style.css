@@ -749,38 +749,54 @@ main {
  * skills 
  */
 
-.skills-title { margin-bottom: 20px; }
+ :root {
+  --bg-dark: #1d1d1f;
+  --text-white: #ffffff;
+  --text-muted: #d3d3d3;
+  --highlight-gold: #f7b731;
+  --border-radius: 9999px;
+}
 
-.skills-list { padding: 20px; }
+.skill {
+  background-color: var(--light-gray-);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  color: var(--text-white);
+}
 
+.skills-title {
+  color: var(--text-white);
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: bold;
+}
 
-.skills-item:not(:last-child) { margin-bottom: 15px; }
-
-.skill .title-wrapper {
+.skills-tag-list {
   display: flex;
-  align-items: center;
-  gap: 5px;
-  margin-bottom: 8px;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 
-.skill .title-wrapper data {
-  color: var(--light-gray);
-  font-size: var(--fs-7);
-  font-weight: var(--fw-300);
+.skill-tag {
+  background-color: #252121; /* dark grey background */
+  color: #ffffff;            /* white text */
+  border: 1px solid #e2b862; /* subtle border */
+  padding: 10px 20px;
+  margin: 8px;
+  border-radius: 25px;
+  display: inline-block;
+  font-weight: 500;
+  transition: background-color 0.3s;
 }
 
-.skill-progress-bg {
-  background: var(--jet);
-  width: 100%;
-  height: 8px;
-  border-radius: 10px;
+.skill-tag:hover {
+  background-color: #444444;
 }
 
-.skill-progress-fill {
-  background: var(--text-gradient-yellow);
-  height: 100%;
-  border-radius: inherit;
-}
+
+
+
 
 
 
