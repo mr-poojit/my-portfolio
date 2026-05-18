@@ -113,6 +113,70 @@ for (let i = 0; i < formInputs.length; i++) {
   });
 }
 
+// Handle form submission via AJAX using FormSubmit.co
+if (form) {
+  form.addEventListener("submit", function (event) {
+    // If running locally from a double-clicked file (file://), fall back to native submission to bypass browser CORS blocks
+    if (window.location.protocol === 'file:') {
+      return; // Let the form submit natively
+    }
+
+    event.preventDefault(); // Prevent native page reload submission
+
+    // Change button text to show sending status
+    const btnText = formBtn.querySelector("span");
+    const originalBtnText = btnText ? btnText.textContent : "Send Message";
+    if (btnText) btnText.textContent = "Sending...";
+    formBtn.setAttribute("disabled", "");
+
+    const formData = new FormData(form);
+    
+    // Web3Forms AJAX endpoint
+    fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      headers: { 
+        'Content-Type': 'application/json',
+        'Accept': 'application/json'
+      },
+      body: JSON.stringify(Object.fromEntries(formData))
+    })
+    .then(response => response.json())
+    .then(data => {
+      if (data.success === true || data.success === "true") {
+        // Show success message
+        const successMessage = document.getElementById("success-message");
+        if (successMessage) {
+          successMessage.style.display = "block";
+          successMessage.style.marginTop = "15px";
+          successMessage.style.fontSize = "16px";
+          successMessage.style.color = "var(--orange-yellow-crayola)";
+          successMessage.style.fontWeight = "500";
+          successMessage.style.textAlign = "center";
+          
+          // Auto-hide success message after 5 seconds
+          setTimeout(() => {
+            successMessage.style.display = "none";
+          }, 5000);
+        }
+        
+        // Clear form inputs
+        form.reset();
+        formBtn.setAttribute("disabled", "");
+      } else {
+        alert("Something went wrong. Please try again.");
+        if (btnText) btnText.textContent = originalBtnText;
+        formBtn.removeAttribute("disabled");
+      }
+    })
+    .catch(error => {
+      console.error("Error submitting form:", error);
+      alert("Unable to send message. Please check your internet connection.");
+      if (btnText) btnText.textContent = originalBtnText;
+      formBtn.removeAttribute("disabled");
+    });
+  });
+}
+
 // page navigation variables
 const navigationLinks = document.querySelectorAll("[data-nav-link]");
 const pages = document.querySelectorAll("[data-page]");
