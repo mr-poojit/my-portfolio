@@ -1,974 +1,1845 @@
 <!DOCTYPE html>
-<html lang="en">
+
+<html class="dark scroll-smooth" lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Poojit's Portfolio</title>
-
-  <!--
-    - favicon
-  -->
-  <link rel="shortcut icon" href="./assets/images/logo.avif" type="image/x-icon">
-
-  <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css">
-
-  <!--
-    - google font link
-  -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <meta charset="utf-8" />
+  <title>Poojit Jagadeesh Nagaloti — Product &amp; AI Engineer</title>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta content="web_standard" name="shell-type" />
+  <link rel="icon" type="image/png" href="./assets/images/favicon.png" />
+  <link rel="shortcut icon" type="image/png" href="./assets/images/favicon.png" />
+  <link rel="apple-touch-icon" href="./assets/images/favicon.png" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/tailwind.css" />
 </head>
 
-<body>
-
-  <!--
-    - #MAIN
-  -->
-
-  <main>
-
-    <!--
-      - #SIDEBAR
-    -->
-
-    <aside class="sidebar" data-sidebar>
-
-      <div class="sidebar-info">
-
-        <figure class="avatar-box">
-          <img src="./assets/images/my-avatar.png" alt="Poojit Nagaloti" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h1 class="name" title="Poojit Nagaloti">Poojit Nagaloti</h1>
-
-          <p class="title">Software Engineer</p>
-        </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
-
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-
-      </div>
-
-      <div class="sidebar-info_more">
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Email</p>
-
-              <a href="poojitnagaloti611@gmail.com" class="contact-link">poojitnagaloti611@gmail.com</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Phone</p>
-
-              <a href="tel:+919538212512" class="contact-link">+91 9538212512</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Birthday</p>
-
-              <time datetime="2003-12-17">December 17, 2003</time>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-
-              <address>Bangalore, India</address>
-            </div>
-
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-          <li class="social-item">
-            <a href="https://github.com/mr-poojit" class="social-link">
-              <ion-icon name="logo-github"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://www.linkedin.com/in/poojit-jagadeesh-nagaloti-a0553323b/" class="social-link">
-              <ion-icon name="logo-linkedIn"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://x.com/PoojitNagaloti?t=xG67navi8hx0ibjLLqP90Q&s=08 " class="social-link">
-              <ion-icon name="logo-twitter"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://www.instagram.com/poojit_n_?igsh=a2VoOTRkeTk4Mzgy" class="social-link">
-              <ion-icon name="logo-instagram"></ion-icon>
-            </a>
-          </li>
-
-        </ul>
-
-      </div>
-
-    </aside>
-
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Projects</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Experience</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-
-        </ul>
-
+<body
+  class="bg-background font-body-md text-on-surface min-h-screen selection:bg-primary selection:text-on-primary antialiased relative">
+  <header
+    class="fixed top-4 md:top-6 left-0 right-0 z-50 flex flex-col items-center pointer-events-none px-4 md:px-gutter">
+    <div
+      class="pointer-events-auto w-full max-w-fit h-14 bg-surface-container-lowest/85 backdrop-blur-xl border border-outline-variant/30 rounded-full px-3 pl-4 md:px-space-sm md:pl-space-md flex items-center justify-between gap-3 md:gap-space-md shadow-2xl">
+      <a class="flex items-center gap-space-xs shrink-0" data-path="overview" href="#overview">
+        <span class="font-label-code text-label-code text-primary uppercase font-bold tracking-tight">Poojit</span>
+      </a>
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-space-xs p-space-xs" id="desktop-nav">
+        <a class="nav-link font-label-code text-label-code px-3 py-1.5 transition-all bg-surface-container-high text-primary rounded-full"
+          data-nav-section="overview" href="#overview">Overview</a>
+        <a class="nav-link text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/50 font-label-code text-label-code px-3 py-1.5 transition-all rounded-full"
+          data-nav-section="about" href="#about">About</a>
+        <a class="nav-link text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/50 font-label-code text-label-code px-3 py-1.5 transition-all rounded-full"
+          data-nav-section="skills" href="#skills">Skills</a>
+        <a class="nav-link text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/50 font-label-code text-label-code px-3 py-1.5 transition-all rounded-full"
+          data-nav-section="projects" href="#projects">Projects</a>
+        <a class="nav-link text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/50 font-label-code text-label-code px-3 py-1.5 transition-all rounded-full"
+          data-nav-section="experience" href="#experience">Experience</a>
+        <a class="nav-link text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/50 font-label-code text-label-code px-3 py-1.5 transition-all rounded-full"
+          data-nav-section="education" href="#education">Education</a>
+        <a class="nav-link text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/50 font-label-code text-label-code px-3 py-1.5 transition-all rounded-full"
+          data-nav-section="contact" href="#contact">Contact</a>
       </nav>
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="./assets/docs/Poojit_AI_FullStack_Resume.pdf" download
+          class="h-9 px-3.5 rounded-full bg-primary text-black hover:bg-neutral-200 transition-colors flex items-center justify-center font-label-code text-xs font-semibold gap-1">
+          <span>CV</span>
+          <span class="text-[10px]">↓</span>
+        </a>
+        <div class="w-px h-5 bg-outline-variant/40 mx-0.5"></div>
+        <img alt="Poojit"
+          class="w-8 h-8 rounded-full object-cover object-top border border-outline-variant/40 filter grayscale contrast-125"
+          src="./assets/images/poojit-hero-1.jpg" />
+        <button aria-expanded="false" aria-label="Toggle Menu"
+          class="lg:hidden w-9 h-9 rounded-full border border-white/15 bg-surface-container-high/60 text-primary flex items-center justify-center hover:bg-surface-container-high transition-colors"
+          id="mobile-menu-btn" type="button">
+          <span class="material-symbols-outlined text-[20px]" id="mobile-menu-icon">menu</span>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile & Tablet Dropdown Menu -->
+    <nav aria-label="Mobile Navigation"
+      class="pointer-events-auto hidden lg:hidden mt-2 w-full max-w-sm bg-surface-container-lowest/95 backdrop-blur-xl border border-outline-variant/30 rounded-2xl p-2 shadow-2xl flex-col gap-1"
+      id="mobile-nav-menu">
+      <a class="mobile-nav-link font-label-code text-xs px-4 py-2.5 rounded-xl bg-surface-container-high text-primary transition-all"
+        data-nav-section="overview" href="#overview">00 // Overview</a>
+      <a class="mobile-nav-link font-label-code text-xs px-4 py-2.5 rounded-xl text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/50 transition-all"
+        data-nav-section="about" href="#about">01 // About</a>
+      <a class="mobile-nav-link font-label-code text-xs px-4 py-2.5 rounded-xl text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/50 transition-all"
+        data-nav-section="skills" href="#skills">02 // Skills</a>
+      <a class="mobile-nav-link font-label-code text-xs px-4 py-2.5 rounded-xl text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/50 transition-all"
+        data-nav-section="projects" href="#projects">03 // Projects</a>
+      <a class="mobile-nav-link font-label-code text-xs px-4 py-2.5 rounded-xl text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/50 transition-all"
+        data-nav-section="experience" href="#experience">04 // Experience</a>
+      <a class="mobile-nav-link font-label-code text-xs px-4 py-2.5 rounded-xl text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/50 transition-all"
+        data-nav-section="education" href="#education">05 // Education</a>
+      <a class="mobile-nav-link font-label-code text-xs px-4 py-2.5 rounded-xl text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/50 transition-all"
+        data-nav-section="contact" href="#contact">06 // Contact</a>
+    </nav>
+  </header>
+  <main class="w-full pt-20 bg-background">
+    <div
+      class="flex flex-col w-full text-on-surface bg-surface-dim overflow-x-hidden selection:bg-primary selection:text-surface-dim">
+      <!-- Code Stream Ambient Background Style -->
+      <style>
+        @keyframes marqueeCode {
+          0% {
+            transform: translateY(0%);
+          }
 
+          100% {
+            transform: translateY(-50%);
+          }
+        }
 
+        .animate-code-drift {
+          animation: marqueeCode 45s linear infinite;
+        }
 
-      <!--
-        - #ABOUT
-      -->
+        @keyframes pulseGlow {
 
-      <article class="about  active" data-page="about">
+          0%,
+          100% {
+            opacity: 0.35;
+            transform: scale(1);
+          }
 
-        <header>
-          <h2 class="h2 article-title">About me</h2>
-        </header>
+          50% {
+            opacity: 0.85;
+            transform: scale(1.08);
+          }
+        }
 
-        <section class="about-text">
-          <p>
-            I'm a tech-savvy, innovation-driven engineer with expertise in embedded systems, AI, 
-            and digital marketing, eager to create cutting-edge solutions in both hardware and software domains.
-          </p>
+        .animate-node-glow {
+          animation: pulseGlow 3s ease-in-out infinite;
+        }
+      </style>
+      <!-- 1. HERO SECTION -->
+      <section
+        class="relative w-full min-h-[86vh] md:min-h-[92vh] flex flex-col justify-between px-gutter-mobile md:px-margin pt-10 md:pt-16 pb-8 bg-[#141414] border-b border-outline-variant/30 overflow-hidden scroll-mt-24"
+        id="overview">
+        <!-- Ambient Drifting Code Rain/Stream (Low Opacity Brutalist Layer) -->
+        <div
+          class="absolute inset-0 pointer-events-none select-none opacity-[0.045] font-label-code text-label-code text-primary overflow-hidden leading-relaxed z-0">
+          <div class="animate-code-drift whitespace-pre">
+            // LangGraph Agentic Pipeline: Parsing -> Matching -> Scoring
+            from langgraph.graph import StateGraph, END
+            from langchain_openai import ChatOpenAI
+            from faiss import IndexFlatIP
 
-          <p>
-            My job is to develop innovative embedded systems and AI-driven solutions that are both efficient and impactful. 
-            I ensure that every project I work on is technically robust, user-friendly, and optimized for real-world applications. 
-            Moreover, I bring a unique blend of engineering and digital marketing expertise, making sure that technology not only works but also reaches the right audience effectively. 
-            My aim is to bridge the gap between hardware, software, and business strategy, delivering solutions that are cutting-edge, scalable, and market-ready. 🚀
-          </p>
-        </section>
+            class ResumeEvaluationState(TypedDict):
+            raw_resume: str
+            parsed_skills: list[str]
+            job_embedding: list[float]
+            match_score: float
+            relevance_report: dict
 
+            async def parse_candidate_node(state: ResumeEvaluationState):
+            llm = ChatOpenAI(model="gpt-4o", temperature=0)
+            parsed = await llm.ainvoke(f"Extract key skills, experience & PRD metrics: {state['raw_resume']}")
+            return {"parsed_skills": parsed.content}
 
-        <!--
-          - service
-        -->
+            async def faiss_vector_match_node(state: ResumeEvaluationState):
+            query_vec = embed_model.get_embedding(state['parsed_skills'])
+            D, I = faiss_index.search(query_vec, k=5)
+            return {"match_score": float(D[0][0])}
 
-        <section class="service">
+            workflow = StateGraph(ResumeEvaluationState)
+            workflow.add_node("parser", parse_candidate_node)
+            workflow.add_node("matcher", faiss_vector_match_node)
+            workflow.set_entry_point("parser")
+            workflow.add_edge("parser", "matcher")
+            workflow.add_edge("matcher", END)
+            app = workflow.compile()
 
-          <h3 class="h3 service-title">What I'm doing</h3>
-
-        </section>
-
-        <!--
-          - testimonials modal
-        -->
-
-        <li class="testimonials">
-          <section class="content-card" data-testimonials-item>
-      
-            <figure class="testimonials-avatar-box">
-              <img src="./assets/images/icon-design.svg" alt="Daniel Lewis" width="60" data-testimonials-avatar>
-            </figure>
-      
-            <h4 class="h4 testimonials-item-title" data-testimonials-title>Trainee Engineer</h4>
-      
-            <div class="testimonials-text" data-testimonials-text>
-              <p>
-                As a Trainee Engineer at Angstromers Engineering Solutions, 
-                I design, develop, and test electronic systems while working closely with senior engineers to gain hands-on experience.
+            // RetellAI Real-Time Voice Agent & Tool Webhook
+            @api.post("/webhook/voice-agent")
+            async def handle_call_turn(payload: RetellWebhookPayload):
+            if payload.event == "book_appointment":
+            booking = await calendar_service.create_slot(payload.args)
+            await smtp_mailer.send_confirmation(payload.user_email, booking)
+            return {"status": "confirmed", "message": "Appointment scheduled"}
+            return {"status": "ok"}
+          </div>
+        </div>
+        <!-- Top Meta Identifier -->
+        <div
+          class="relative z-10 flex flex-wrap items-center justify-between gap-2 font-label-micro text-label-micro text-outline uppercase tracking-widest pt-2">
+          <span class="flex items-center gap-2">
+            <span class="inline-block w-2 h-2 rounded-full bg-primary animate-ping"></span>
+            NODE // PRODUCT × AI
+          </span>
+          <span class="hidden sm:inline-block text-on-surface-variant font-label-code">PRDs · USER FLOWS · 0→1
+            SHIPPING</span>
+          <span>BANGALORE, INDIA</span>
+        </div>
+        <!-- Massive Center Display Typography & Overlapping Portrait -->
+        <div class="relative z-10 my-auto flex flex-col items-center justify-center text-center py-6 md:py-12">
+          <h1
+            class="text-[#F2F2F0] font-headline-lg font-bold tracking-[-0.045em] leading-[0.86] text-[clamp(2.25rem,8vw,8.8rem)] uppercase select-none transition-transform duration-500 max-w-full">
+            <span class="text-outline-variant font-label-code font-light tracking-normal select-none">&lt;</span>
+            PRODUCT &amp;
+            <br />
+            AI ENGINEER
+            <span class="text-outline-variant font-label-code font-light tracking-normal select-none">&gt;</span>
+          </h1>
+          <!-- High-contrast grayscale portrait overlapping bottom of giant heading -->
+          <div class="relative -mt-6 sm:-mt-14 md:-mt-20 z-20 group">
+            <div
+              class="relative w-44 h-44 sm:w-56 sm:h-56 md:w-72 md:h-72 rounded-2xl overflow-hidden border border-white/20 bg-surface-container-lowest shadow-2xl p-1 bg-gradient-to-b from-white/20 via-white/5 to-transparent backdrop-blur-md">
+              <img alt="Poojit"
+                class="w-full h-full object-cover object-top rounded-xl filter grayscale contrast-125 brightness-95 group-hover:scale-105 transition-all duration-700"
+                src="./assets/images/poojit-hero-1.jpg" />
+              <div
+                class="absolute inset-0 rounded-xl bg-gradient-to-t from-[#141414]/70 via-transparent to-transparent opacity-60 pointer-events-none">
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Hero Bottom Bar -->
+        <div
+          class="relative z-10 flex flex-col sm:flex-row sm:items-end justify-between gap-4 pt-6 border-t border-white/10">
+          <div class="font-headline-md font-bold tracking-tight text-[#F2F2F0] text-3xl sm:text-4xl md:text-5xl">
+            ©2026
+          </div>
+          <div class="flex items-center gap-2 font-label-code text-xs sm:text-label-code text-neutral-300 flex-wrap">
+            <span class="text-outline-variant">{{</span>
+            <span class="text-primary font-medium tracking-tight">/PRODUCT STRATEGY, PRDs &amp; AI EXECUTION</span>
+            <span class="text-outline-variant">}}</span>
+            <span class="inline-block w-2 h-4 bg-primary animate-pulse ml-0.5"></span>
+          </div>
+        </div>
+      </section>
+      <!-- 2. INTRO SECTION -->
+      <section
+        class="w-full px-gutter-mobile md:px-margin py-12 md:py-space-xl bg-surface-dim border-b border-outline-variant/20 scroll-mt-24"
+        id="about">
+        <div
+          class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 md:gap-10 lg:gap-12 items-center">
+          <!-- Left Column: Bio / Role Meta -->
+          <div class="md:col-span-1 lg:col-span-4 flex flex-col space-y-6">
+            <div>
+              <span class="font-label-micro text-label-micro text-outline uppercase tracking-widest">CHAPTER //
+                01</span>
+              <h2
+                class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg font-bold text-primary tracking-tighter mt-1">
+                Hi, I'm Poojit.</h2>
+              <p
+                class="font-headline-sm text-lg sm:text-headline-sm text-on-surface-variant font-medium mt-2 leading-snug">
+                Product-Minded Engineer &amp; Aspiring Product Manager
               </p>
             </div>
-      
-          </section>
-        </li>
-        
-        <li class="testimonials">
-          <section class="content-card" data-testimonials-item>
-      
-            <figure class="testimonials-avatar-box">
-              <img src="./assets/images/icon-dev.svg" alt="Auto Dubbing" width="60" data-testimonials-avatar>
-            </figure>
-      
-            <h4 class="h4 testimonials-item-title" data-testimonials-title>Auto Dubbing</h4>
-      
-            <div class="testimonials-text" data-testimonials-text>
-              <p>
-                I am currently working on this project. It is a language translator with video access. 
-                I'm enhancing it to monitor single-person speech and translate it into multiple languages with lip sync.
+            <div class="w-full h-px bg-white/15"></div>
+            <div class="space-y-3 font-label-code text-xs sm:text-label-code text-neutral-300">
+              <div class="text-outline font-label-micro uppercase tracking-widest">CURRENT OCCUPATION</div>
+              <div class="flex flex-col gap-1.5 p-4 rounded-xl bg-surface-container-low/70 border border-white/10">
+                <div class="flex justify-between items-center gap-2">
+                  <span class="text-outline">Company</span>
+                  <span class="text-primary font-medium text-right">Actively Looking for Role</span>
+                </div>
+                <div class="flex justify-between items-center gap-2">
+                  <span class="text-outline">Title</span>
+                  <span class="text-primary font-medium text-right">AI Full Stack Developer</span>
+                </div>
+                <div class="flex justify-between items-center gap-2">
+                  <span class="text-outline">Location</span>
+                  <span class="text-primary font-medium text-right">Bangalore, India</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Center Column: Rounded Portrait Frame -->
+          <div class="md:col-span-1 lg:col-span-3 flex justify-center">
+            <div
+              class="relative w-full max-w-[260px] sm:max-w-[280px] aspect-[4/5] rounded-3xl overflow-hidden border border-white/15 bg-surface-container-low shadow-2xl p-1.5 bg-gradient-to-b from-white/10 to-transparent">
+              <img alt="Poojit"
+                class="w-full h-full object-cover object-top rounded-2xl filter grayscale contrast-110 brightness-95"
+                src="./assets/images/poojit-intro-2.jpg" />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-surface-dim/80 via-transparent to-transparent pointer-events-none">
+              </div>
+              <div
+                class="absolute top-4 left-4 font-label-micro text-[10px] text-primary/80 uppercase px-2 py-0.5 rounded-full bg-black/60 border border-white/10">
+                REC // 2026
+              </div>
+            </div>
+          </div>
+          <!-- Right Column: Pitch & CTA -->
+          <div class="md:col-span-2 lg:col-span-5 flex flex-col justify-between space-y-8">
+            <p class="font-body-lg text-body-lg text-on-surface leading-relaxed">
+              Product-minded engineer with <strong class="text-primary font-semibold">1.5+ years of experience shipping
+                AI-powered features</strong> for live platforms, from requirements and user flows through launch and
+              iteration. Hands-on with <strong class="text-primary font-semibold">SQL, REST APIs, and LLM/agentic
+                workflows (LangGraph, FastAPI, FAISS)</strong>, comfortable working across engineering, design, and
+              business teams to turn user needs into clear PRDs and high-impact products.
+            </p>
+            <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+              <a class="group inline-flex items-center gap-3 bg-primary text-on-primary hover:bg-[#E6E6E6] font-body-md font-semibold px-6 py-3.5 rounded-full transition-all duration-300 shadow-xl active:scale-95"
+                href="#projects">
+                <span>Explore projects</span>
+                <span
+                  class="font-label-code group-hover:translate-x-1 group-hover:-translate-y-0.5 transition-transform duration-200">↗</span>
+              </a>
+              <a class="inline-flex items-center gap-2 border border-white/20 hover:border-white/50 text-[#F2F2F0] hover:bg-white/[0.04] font-label-code text-label-code px-5 py-3.5 rounded-full transition-all duration-200"
+                href="#contact">
+                <span>[ Initiate contact ]</span>
+              </a>
+            </div>
+            <!-- Metric Badges Mini Grid -->
+            <div class="grid grid-cols-3 gap-4 pt-4 border-t border-white/10">
+              <div>
+                <div class="font-headline-sm font-bold text-primary">1.5+</div>
+                <div class="font-label-micro text-outline uppercase tracking-wider mt-0.5">Years Shipping AI</div>
+              </div>
+              <div>
+                <div class="font-headline-sm font-bold text-primary">0→1</div>
+                <div class="font-label-micro text-outline uppercase tracking-wider mt-0.5">PRDs to Launch</div>
+              </div>
+              <div>
+                <div class="font-headline-sm font-bold text-primary">8.4</div>
+                <div class="font-label-micro text-outline uppercase tracking-wider mt-0.5">Engineering CGPA</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 3. TECH STACK SECTION -->
+      <section
+        class="w-full px-gutter-mobile md:px-margin py-12 md:py-space-xl bg-surface-container-lowest border-b border-outline-variant/20 scroll-mt-24"
+        id="skills">
+        <div class="max-w-7xl mx-auto space-y-10">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div>
+              <span class="font-label-micro text-label-micro text-outline uppercase tracking-widest">CHAPTER //
+                02</span>
+              <h2 class="font-headline-lg text-headline-lg font-bold text-primary tracking-tight mt-1">Technical Skills
+              </h2>
+            </div>
+            <p class="font-label-code text-label-code text-outline">
+              Categorized competencies across product, AI models, frameworks, and low-level systems.
+            </p>
+          </div>
+
+          <!-- 6 Dedicated Skill Pillars -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <!-- 01: Product & Analytics -->
+            <div
+              class="bg-surface-container-low/60 border border-white/10 rounded-2xl p-6 flex flex-col space-y-5 hover:border-white/20 transition-all">
+              <div class="flex items-center justify-between pb-3 border-b border-white/10">
+                <div class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-primary text-[20px]">assignment</span>
+                  <h3 class="font-headline-sm text-base font-bold text-primary">Product &amp; Analytics</h3>
+                </div>
+                <span class="font-label-micro text-outline">01</span>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">PRD
+                  Writing</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Requirement
+                  Gathering</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Feature
+                  Scoping</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Backlog
+                  Prioritisation</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">User
+                  Flow Mapping</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Data-Driven
+                  Iteration</span>
+              </div>
+            </div>
+
+            <!-- 02: AI Technologies -->
+            <div
+              class="bg-surface-container-low/60 border border-white/10 rounded-2xl p-6 flex flex-col space-y-5 hover:border-white/20 transition-all">
+              <div class="flex items-center justify-between pb-3 border-b border-white/10">
+                <div class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-primary text-[20px]">neurology</span>
+                  <h3 class="font-headline-sm text-base font-bold text-primary">AI Technologies</h3>
+                </div>
+                <span class="font-label-micro text-outline">02</span>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">OpenAI
+                  GPT / GPT-4o</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Google
+                  Gemini</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">RAG
+                  Pipelines</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Prompt
+                  Engineering</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Vector
+                  Databases</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">FAISS</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Whisper
+                  STT</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">HuggingFace
+                  Transformers</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">LlamaIndex</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">BERT</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Ollama
+                  / Local LLMs</span>
+              </div>
+            </div>
+
+            <!-- 03: Frameworks -->
+            <div
+              class="bg-surface-container-low/60 border border-white/10 rounded-2xl p-6 flex flex-col space-y-5 hover:border-white/20 transition-all">
+              <div class="flex items-center justify-between pb-3 border-b border-white/10">
+                <div class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-primary text-[20px]">layers</span>
+                  <h3 class="font-headline-sm text-base font-bold text-primary">Frameworks</h3>
+                </div>
+                <span class="font-label-micro text-outline">03</span>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">FastAPI</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">LangGraph
+                  (Agentic)</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">LangChain</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Streamlit</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Flask</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">React</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Node.js</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">TensorFlow</span>
+              </div>
+            </div>
+
+            <!-- 04: Data & Languages -->
+            <div
+              class="bg-surface-container-low/60 border border-white/10 rounded-2xl p-6 flex flex-col space-y-5 hover:border-white/20 transition-all">
+              <div class="flex items-center justify-between pb-3 border-b border-white/10">
+                <div class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-primary text-[20px]">terminal</span>
+                  <h3 class="font-headline-sm text-base font-bold text-primary">Data &amp; Languages</h3>
+                </div>
+                <span class="font-label-micro text-outline">04</span>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Python</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">SQL</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">MySQL</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">C
+                  / C++</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Java</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">HTML5</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">CSS3</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">C#</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">.NET</span>
+              </div>
+            </div>
+
+            <!-- 05: Security & Access Control -->
+            <div
+              class="bg-surface-container-low/60 border border-white/10 rounded-2xl p-6 flex flex-col space-y-5 hover:border-white/20 transition-all">
+              <div class="flex items-center justify-between pb-3 border-b border-white/10">
+                <div class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-primary text-[20px]">security</span>
+                  <h3 class="font-headline-sm text-base font-bold text-primary">Security &amp; Access</h3>
+                </div>
+                <span class="font-label-micro text-outline">05</span>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Role-Based
+                  Access (RBAC)</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Authentication
+                  &amp; AuthZ</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">OAuth
+                  2.0 Integration</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">JWT
+                  Token Lifecycle</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Concurrency
+                  &amp; Race-Conditions</span>
+              </div>
+            </div>
+
+            <!-- 06: Tools & Platforms -->
+            <div
+              class="bg-surface-container-low/60 border border-white/10 rounded-2xl p-6 flex flex-col space-y-5 hover:border-white/20 transition-all">
+              <div class="flex items-center justify-between pb-3 border-b border-white/10">
+                <div class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-primary text-[20px]">handyman</span>
+                  <h3 class="font-headline-sm text-base font-bold text-primary">Tools &amp; Platforms</h3>
+                </div>
+                <span class="font-label-micro text-outline">06</span>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">GitHub</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">AWS</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Microsoft
+                  Azure</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Cursor</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Claude
+                  Code</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">VS
+                  Code</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Power
+                  Automate</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Jupyter
+                  Notebooks</span>
+                <span
+                  class="border border-white/15 bg-surface-container-highest/30 py-1 px-3 rounded-full text-xs font-mono text-neutral-300">Google
+                  Colab</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. FEATURED PROJECTS SECTION -->
+      <section
+        class="w-full px-gutter-mobile md:px-margin py-12 md:py-space-xl bg-surface-dim border-b border-outline-variant/20 scroll-mt-24"
+        id="projects">
+        <div class="max-w-7xl mx-auto space-y-12">
+          <!-- Section Header -->
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-4 border-b border-white/10">
+            <div>
+              <span class="font-label-micro text-label-micro text-outline uppercase tracking-widest">CHAPTER //
+                03</span>
+              <h2
+                class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg font-bold text-primary tracking-tight mt-1">
+                Featured Projects</h2>
+              <p class="font-body-md text-on-surface-variant mt-1">
+                Selected AI, full-stack, agentic, and embedded systems projects (2023–2026)
               </p>
             </div>
-      
-          </section>
-        </li>
+            <a class="group inline-flex items-center gap-2 font-label-code text-label-code text-primary hover:text-white transition-colors"
+              href="https://github.com/mr-poojit" rel="noopener noreferrer" target="_blank">
+              <span>GitHub</span>
+              <span
+                class="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200">↗</span>
+            </a>
+          </div>
+          <!-- 4 Glass "Folder" Cards Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+            <!-- Project 1: AI Resume Evaluation System -->
+            <div
+              class="group relative rounded-2xl p-5 sm:p-7 flex flex-col justify-between overflow-hidden bg-white/[0.03] backdrop-blur-md border border-white/10 hover:border-white/30 transition-all duration-300 min-h-[380px] sm:min-h-[440px]">
+              <!-- Folder Tab Ear Header -->
+              <div class="flex items-center justify-between text-outline pb-4 border-b border-white/10 gap-2">
+                <span class="font-label-code text-xs uppercase tracking-wider text-primary font-bold">DIR // 01 —
+                  AGENTIC PLATFORM</span>
+                <span class="font-label-micro text-neutral-400">LANGGRAPH / FAISS</span>
+              </div>
+              <!-- Peeking Code / Visual preview out top -->
+              <div
+                class="my-6 rounded-xl bg-[#0A0A0A] border border-white/10 p-4 font-label-code text-[11px] sm:text-[12px] leading-relaxed text-neutral-300 shadow-inner overflow-hidden group-hover:border-white/20 transition-all">
+                <div
+                  class="flex items-center justify-between pb-2 mb-2 border-b border-white/10 text-outline text-[10px]">
+                  <span>resume_evaluator.py</span>
+                  <span>v2.1 // langgraph_state</span>
+                </div>
+                <pre class="text-neutral-400 font-mono overflow-x-auto"><code><span class="text-white">class</span> <span class="text-neutral-200">AgenticResumeMatcher</span>:
+  <span class="text-white">async def</span> <span class="text-neutral-200">evaluate_pipeline</span>(self, resume_doc, jd_text):
+    <span class="text-neutral-500"># LangGraph multi-stage state: parse -> match -> score</span>
+    parsed = await parse_skills_agent(resume_doc)
+    faiss_matches = await vector_index.similarity(parsed.vec, jd_text)
+    scores = await relevance_scorer(faiss_matches, experience_weight=1.2)
+    <span class="text-white">return</span> structured_score_report(scores)</code></pre>
+              </div>
+              <!-- Title and bottom controls -->
+              <div class="pt-4 border-t border-white/10 flex items-end justify-between gap-4">
+                <div>
+                  <h3
+                    class="font-headline-sm text-headline-sm font-bold text-primary group-hover:text-white transition-colors">
+                    AI Resume Evaluation System
+                  </h3>
+                  <p class="font-body-md text-on-surface-variant text-sm mt-1 max-w-sm">
+                    End-to-end recruitment platform using FastAPI, OpenAI GPT, and FAISS. Multi-stage agentic evaluation
+                    (parsing → matching → scoring) via LangGraph, Whisper STT voice querying, and auto JD generation.
+                  </p>
+                  <div class="mt-4">
+                    <a class="inline-flex items-center gap-1.5 font-label-code text-label-code text-primary hover:underline"
+                      href="https://github.com/mr-poojit/ai_resume_evaluation_system" target="_blank">
+                      <span>View project</span>
+                      <span class="transition-transform group-hover:translate-x-0.5">↗</span>
+                    </a>
+                  </div>
+                </div>
+                <a aria-label="AI Resume Evaluation System GitHub"
+                  class="w-12 h-12 rounded-xl bg-white text-black flex items-center justify-center font-bold text-lg hover:bg-neutral-200 transition-colors shadow-lg flex-shrink-0"
+                  href="https://github.com/mr-poojit/ai_resume_evaluation_system" target="_blank">
+                  ↗
+                </a>
+              </div>
+            </div>
+            <!-- Project 2: AI Voice Receptionist Agent -->
+            <div
+              class="group relative rounded-2xl p-7 flex flex-col justify-between overflow-hidden bg-white/[0.03] backdrop-blur-md border border-white/10 hover:border-white/30 transition-all duration-300 min-h-[440px]">
+              <div class="flex items-center justify-between text-outline pb-4 border-b border-white/10">
+                <span class="font-label-code text-xs uppercase tracking-wider text-primary font-bold">DIR // 02 — VOICE
+                  AI</span>
+                <span class="font-label-micro text-neutral-400">RETELLAI / GPT-4o</span>
+              </div>
+              <!-- Peeking UI Graphic / Data Index Visual -->
+              <div
+                class="my-6 rounded-xl bg-[#0A0A0A] border border-white/10 p-5 shadow-inner group-hover:border-white/20 transition-all">
+                <div
+                  class="flex justify-between items-center text-outline font-label-micro text-[10px] pb-3 border-b border-white/10">
+                  <span>VOICE APPOINTMENT STATE MACHINE</span>
+                  <span>RETELLAI + FASTAPI WEBHOOK</span>
+                </div>
+                <div class="py-3 flex items-center justify-around gap-2">
+                  <div class="flex flex-col items-center">
+                    <div
+                      class="w-10 h-10 rounded-full border border-white/30 flex items-center justify-center font-mono text-xs text-white">
+                      STT</div>
+                    <span class="font-label-micro text-[10px] text-outline mt-1">Voice</span>
+                  </div>
+                  <div class="h-px flex-1 bg-white/20"></div>
+                  <div class="flex flex-col items-center">
+                    <div
+                      class="w-10 h-10 rounded-full border border-primary bg-white/10 flex items-center justify-center font-mono text-xs text-white">
+                      4o</div>
+                    <span class="font-label-micro text-[10px] text-outline mt-1">Router</span>
+                  </div>
+                  <div class="h-px flex-1 bg-white/20"></div>
+                  <div class="flex flex-col items-center">
+                    <div
+                      class="w-10 h-10 rounded-full border border-white/30 flex items-center justify-center font-mono text-xs text-white">
+                      API</div>
+                    <span class="font-label-micro text-[10px] text-outline mt-1">Book</span>
+                  </div>
+                </div>
+                <div
+                  class="bg-surface-container-lowest p-2 rounded text-[11px] font-mono text-neutral-400 flex justify-between">
+                  <span>Google Sheets Sync</span>
+                  <span class="text-white">SMTP Confirmation: Auto</span>
+                </div>
+              </div>
+              <div class="pt-4 border-t border-white/10 flex items-end justify-between gap-4">
+                <div>
+                  <h3
+                    class="font-headline-sm text-headline-sm font-bold text-primary group-hover:text-white transition-colors">
+                    AI Voice Receptionist Agent
+                  </h3>
+                  <p class="font-body-md text-on-surface-variant text-sm mt-1 max-w-sm">
+                    Production-ready dental clinic voice agent built with RetellAI Conversational Flow and GPT-4o.
+                    Handles appointment booking, FAQ routing, Pydantic data validation, Google Sheets logging, and
+                    instant SMTP email confirmation.
+                  </p>
+                  <div class="mt-4">
+                    <a class="inline-flex items-center gap-1.5 font-label-code text-label-code text-primary hover:underline"
+                      href="https://github.com/mr-poojit?tab=repositories" target="_blank">
+                      <span>View GitHub</span>
+                      <span class="transition-transform group-hover:translate-x-0.5">↗</span>
+                    </a>
+                  </div>
+                </div>
+                <a aria-label="AI Voice Receptionist Agent GitHub"
+                  class="w-12 h-12 rounded-xl bg-white text-black flex items-center justify-center font-bold text-lg hover:bg-neutral-200 transition-colors shadow-lg flex-shrink-0"
+                  href="https://github.com/mr-poojit?tab=repositories" target="_blank">
+                  ↗
+                </a>
+              </div>
+            </div>
+            <!-- Project 3: Spidy AI Voice Assistant -->
+            <div
+              class="group relative rounded-2xl p-5 sm:p-7 flex flex-col justify-between overflow-hidden bg-white/[0.03] backdrop-blur-md border border-white/10 hover:border-white/30 transition-all duration-300 min-h-[380px] sm:min-h-[440px]">
+              <div class="flex items-center justify-between text-outline pb-4 border-b border-white/10">
+                <span class="font-label-code text-xs uppercase tracking-wider text-primary font-bold">DIR // 03 — LOCAL
+                  LLM</span>
+                <span class="font-label-micro text-neutral-400">JARVIS ASSISTANT</span>
+              </div>
+              <!-- Peeking Canvas Workspace Visual Preview -->
+              <div
+                class="my-6 rounded-xl bg-[#0A0A0A] border border-white/10 p-4 shadow-inner group-hover:border-white/20 transition-all">
+                <div
+                  class="flex justify-between items-center text-outline font-label-micro text-[10px] pb-2 border-b border-white/10">
+                  <span>VOSK WAKE WORD &amp; OLLAMA RUNTIME</span>
+                  <span>100% PRIVATE INFERENCE</span>
+                </div>
+                <div
+                  class="h-28 w-full bg-surface-container-high/40 rounded-lg p-2.5 flex flex-col justify-between relative overflow-hidden border border-white/5">
+                  <div class="flex gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-white/30"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-white/20"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-white/10"></span>
+                  </div>
+                  <div class="flex items-center justify-center text-center">
+                    <span
+                      class="font-label-code text-[11px] sm:text-[12px] text-neutral-300 bg-black/60 px-3 py-1 rounded-md border border-white/10">
+                      ∼ Always-On "Hey Spidey" Wake Word · Modular Speech, Ollama Brain &amp; Automation ∼
+                    </span>
+                  </div>
+                  <div class="flex justify-between items-center font-label-micro text-[10px] text-outline">
+                    <span>WAKE WORD: ACTIVE</span>
+                    <span>LLM: LOCAL LLaMA</span>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-4 border-t border-white/10 flex items-end justify-between gap-4">
+                <div>
+                  <h3
+                    class="font-headline-sm text-headline-sm font-bold text-primary group-hover:text-white transition-colors">
+                    Spidy AI Voice Assistant
+                  </h3>
+                  <p class="font-body-md text-on-surface-variant text-sm mt-1 max-w-sm">
+                    Always-on JARVIS-style assistant with custom wake-word detection ("Hey Spidey") via Vosk &amp;
+                    Google Speech. Features 4-component architecture running Ollama local LLM for private, zero-cloud
+                    system command execution.
+                  </p>
+                  <div class="mt-4">
+                    <a class="inline-flex items-center gap-1.5 font-label-code text-label-code text-primary hover:underline"
+                      href="https://github.com/mr-poojit/spidy_assistant" target="_blank">
+                      <span>View project</span>
+                      <span class="transition-transform group-hover:translate-x-0.5">↗</span>
+                    </a>
+                  </div>
+                </div>
+                <a aria-label="Spidy AI Voice Assistant GitHub"
+                  class="w-12 h-12 rounded-xl bg-white text-black flex items-center justify-center font-bold text-lg hover:bg-neutral-200 transition-colors shadow-lg flex-shrink-0"
+                  href="https://github.com/mr-poojit/spidy_assistant" target="_blank">
+                  ↗
+                </a>
+              </div>
+            </div>
+            <!-- Project 4: Reddit Persona Generator -->
+            <div
+              class="group relative rounded-2xl p-5 sm:p-7 flex flex-col justify-between overflow-hidden bg-white/[0.03] backdrop-blur-md border border-white/10 hover:border-white/30 transition-all duration-300 min-h-[380px] sm:min-h-[440px]">
+              <div class="flex items-center justify-between text-outline pb-4 border-b border-white/10">
+                <span class="font-label-code text-xs uppercase tracking-wider text-primary font-bold">DIR // 04 — LLM
+                  AGENT</span>
+                <span class="font-label-micro text-neutral-400">REDDIT USER PROFILER</span>
+              </div>
+              <!-- Peeking Visual -->
+              <div
+                class="my-6 rounded-xl bg-[#0A0A0A] border border-white/10 p-4 shadow-inner group-hover:border-white/20 transition-all">
+                <div
+                  class="flex justify-between items-center text-outline font-label-micro text-[10px] pb-2 border-b border-white/10">
+                  <span>REDDIT SCRAPER // SENTIMENT ENGINE</span>
+                  <span class="text-white">STATUS: ACTIVE</span>
+                </div>
+                <div class="py-2.5 font-label-code text-[11px] space-y-1.5 text-neutral-300">
+                  <div class="flex justify-between"><span class="text-neutral-500">Target:</span><span
+                      class="text-white">u/developer_persona</span></div>
+                  <div class="flex justify-between"><span class="text-neutral-500">Activity:</span><span>142
+                      submissions, 650 comments</span></div>
+                  <div class="flex justify-between"><span class="text-neutral-500">Tone Analysis:</span><span
+                      class="text-primary font-semibold">Analytical · High Agency · Tech-focused</span></div>
+                  <div class="flex justify-between"><span class="text-neutral-500">Output:</span><span
+                      class="text-neutral-400">Structured Markdown Persona Dossier</span></div>
+                </div>
+              </div>
+              <div class="pt-4 border-t border-white/10 flex items-end justify-between gap-4">
+                <div>
+                  <h3
+                    class="font-headline-sm text-headline-sm font-bold text-primary group-hover:text-white transition-colors">
+                    Reddit Persona Generator
+                  </h3>
+                  <p class="font-body-md text-on-surface-variant text-sm mt-1 max-w-sm">
+                    Python tool that scrapes Reddit profile activity and leverages LLMs to synthesize detailed
+                    psychological personas, writing style nuances, and sentiment metrics.
+                  </p>
+                  <div class="mt-4">
+                    <a class="inline-flex items-center gap-1.5 font-label-code text-label-code text-primary hover:underline"
+                      href="https://github.com/mr-poojit/reddit_persona_generator" target="_blank">
+                      <span>View project</span>
+                      <span class="transition-transform group-hover:translate-x-0.5">↗</span>
+                    </a>
+                  </div>
+                </div>
+                <a aria-label="Reddit Persona Generator details"
+                  class="w-12 h-12 rounded-xl bg-white text-black flex items-center justify-center font-bold text-lg hover:bg-neutral-200 transition-colors shadow-lg flex-shrink-0"
+                  href="https://github.com/mr-poojit/reddit_persona_generator" target="_blank">
+                  ↗
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- END 4 Glass "Folder" Cards Grid -->
 
-        <div class="modal-container" data-modal-container>
+          <!-- Other Notable Projects -->
+          <div class="mt-10 pt-8 border-t border-white/10 w-full">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+              <span class="font-label-micro text-outline uppercase tracking-widest">SELECTED PORTFOLIO ARCHIVE //
+                PRODUCTION &amp; CLIENT APPS</span>
+              <span class="font-label-code text-xs text-outline">Web Apps · Computer Vision · NLP</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
 
-          <div class="overlay" data-overlay></div>
+              <!-- Sareeswati Heaven -->
+              <a href="https://sareeswati-heaven.vercel.app/" target="_blank" rel="noopener noreferrer"
+                class="group p-5 rounded-2xl bg-white/[0.02] border border-white/10 hover:border-white/30 transition-all flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between text-outline text-xs font-mono mb-2">
+                    <span>E-COMMERCE // LIVE</span>
+                    <span
+                      class="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform text-primary font-bold">↗</span>
+                  </div>
+                  <h4
+                    class="font-headline-sm text-base font-bold text-primary group-hover:text-white transition-colors">
+                    Sareeswati Heaven</h4>
+                  <p class="font-body-md text-xs text-on-surface-variant mt-2 leading-relaxed">
+                    Elegant production e-commerce store built for handcrafted saree collections with modern responsive
+                    UI/UX, filter systems, and seamless checkout.
+                  </p>
+                </div>
+                <div
+                  class="mt-4 pt-3 border-t border-white/5 flex items-center justify-between gap-2 text-[11px] font-mono text-outline">
+                  <span class="truncate">sareeswati-heaven.vercel.app</span>
+                  <span class="text-primary font-medium shrink-0">Live ↗</span>
+                </div>
+              </a>
 
-          <section class="testimonials-modal">
+              <!-- AI Appointment Scheduler -->
+              <a href="https://github.com/mr-poojit/ai_agent" target="_blank" rel="noopener noreferrer"
+                class="group p-5 rounded-2xl bg-white/[0.02] border border-white/10 hover:border-white/30 transition-all flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between text-outline text-xs font-mono mb-2">
+                    <span>AI AGENT // FASTAPI</span>
+                    <span
+                      class="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform text-primary font-bold">↗</span>
+                  </div>
+                  <h4
+                    class="font-headline-sm text-base font-bold text-primary group-hover:text-white transition-colors">
+                    AI Appointment Scheduler</h4>
+                  <p class="font-body-md text-xs text-on-surface-variant mt-2 leading-relaxed">
+                    Conversational agent managing meeting reservations via natural language with Google Calendar API
+                    sync and automatic timezone reconciliation.
+                  </p>
+                </div>
+                <div
+                  class="mt-4 pt-3 border-t border-white/5 flex items-center justify-between gap-2 text-[11px] font-mono text-outline">
+                  <span class="truncate">github.com/mr-poojit/ai_agent</span>
+                  <span class="text-primary font-medium shrink-0">Repo ↗</span>
+                </div>
+              </a>
 
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
-            </button>
+              <!-- Auto Dubbing -->
+              <a href="https://github.com/mr-poojit/auto-dubbing" target="_blank" rel="noopener noreferrer"
+                class="group p-5 rounded-2xl bg-white/[0.02] border border-white/10 hover:border-white/30 transition-all flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between text-outline text-xs font-mono mb-2">
+                    <span>SPEECH // LIP-SYNC</span>
+                    <span
+                      class="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform text-primary font-bold">↗</span>
+                  </div>
+                  <h4
+                    class="font-headline-sm text-base font-bold text-primary group-hover:text-white transition-colors">
+                    Auto Dubbing Engine</h4>
+                  <p class="font-body-md text-xs text-on-surface-variant mt-2 leading-relaxed">
+                    Video language translator monitoring single-person speech and translating to target languages with
+                    deep-learning based lip sync matching.
+                  </p>
+                </div>
+                <div
+                  class="mt-4 pt-3 border-t border-white/5 flex items-center justify-between gap-2 text-[11px] font-mono text-outline">
+                  <span class="truncate">github.com/mr-poojit/auto-dubbing</span>
+                  <span class="text-primary font-medium shrink-0">Repo ↗</span>
+                </div>
+              </a>
 
-          </section>
+              <!-- Noise Pollution HeatMaps -->
+              <a href="https://github.com/mr-poojit/heat-maps" target="_blank" rel="noopener noreferrer"
+                class="group p-5 rounded-2xl bg-white/[0.02] border border-white/10 hover:border-white/30 transition-all flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between text-outline text-xs font-mono mb-2">
+                    <span>YOLO // COMPUTER VISION</span>
+                    <span
+                      class="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform text-primary font-bold">↗</span>
+                  </div>
+                  <h4
+                    class="font-headline-sm text-base font-bold text-primary group-hover:text-white transition-colors">
+                    Noise Pollution HeatMaps</h4>
+                  <p class="font-body-md text-xs text-on-surface-variant mt-2 leading-relaxed">
+                    Computer vision pipeline identifying vehicles in live traffic video feeds and generating dynamic
+                    spatio-temporal heatmap overlays.
+                  </p>
+                </div>
+                <div
+                  class="mt-4 pt-3 border-t border-white/5 flex items-center justify-between gap-2 text-[11px] font-mono text-outline">
+                  <span class="truncate">github.com/mr-poojit/heat-maps</span>
+                  <span class="text-primary font-medium shrink-0">Repo ↗</span>
+                </div>
+              </a>
+
+              <!-- Real-Time Language Translator -->
+              <a href="https://github.com/mr-poojit/real-time-language-translator" target="_blank"
+                rel="noopener noreferrer"
+                class="group p-5 rounded-2xl bg-white/[0.02] border border-white/10 hover:border-white/30 transition-all flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between text-outline text-xs font-mono mb-2">
+                    <span>NLP // SPEECH-TO-SPEECH</span>
+                    <span
+                      class="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform text-primary font-bold">↗</span>
+                  </div>
+                  <h4
+                    class="font-headline-sm text-base font-bold text-primary group-hover:text-white transition-colors">
+                    Real-Time Language Translator</h4>
+                  <p class="font-body-md text-xs text-on-surface-variant mt-2 leading-relaxed">
+                    Multilingual speech translation and synthesis pipeline capturing microphone audio, translating
+                    across languages, and speaking output in real time.
+                  </p>
+                </div>
+                <div
+                  class="mt-4 pt-3 border-t border-white/5 flex items-center justify-between gap-2 text-[11px] font-mono text-outline">
+                  <span class="truncate">github.com/mr-poojit/real-time-language-translator</span>
+                  <span class="text-primary font-medium shrink-0">Repo ↗</span>
+                </div>
+              </a>
+
+              <!-- Kitti LiDAR Object Detection -->
+              <a href="https://github.com/mr-poojit/kitti-object-detection-using-multisensor" target="_blank"
+                rel="noopener noreferrer"
+                class="group p-5 rounded-2xl bg-white/[0.02] border border-white/10 hover:border-white/30 transition-all flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between text-outline text-xs font-mono mb-2">
+                    <span>LiDAR // SENSOR FUSION</span>
+                    <span
+                      class="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform text-primary font-bold">↗</span>
+                  </div>
+                  <h4
+                    class="font-headline-sm text-base font-bold text-primary group-hover:text-white transition-colors">
+                    Kitti Object Detection</h4>
+                  <p class="font-body-md text-xs text-on-surface-variant mt-2 leading-relaxed">
+                    Processes 3D point cloud LiDAR sensor data to classify vehicular motion, distance thresholds, and
+                    bounding envelope metrics.
+                  </p>
+                </div>
+                <div
+                  class="mt-4 pt-3 border-t border-white/5 flex items-center justify-between gap-2 text-[11px] font-mono text-outline">
+                  <span class="truncate">github.com/mr-poojit/kitti-object-detection-using-multisensor</span>
+                  <span class="text-primary font-medium shrink-0">Repo ↗</span>
+                </div>
+              </a>
+
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 5. WORK EXPERIENCE SECTION -->
+      <section
+        class="w-full px-gutter-mobile md:px-margin py-12 md:py-space-xl bg-surface-container-lowest border-b border-outline-variant/20 scroll-mt-24"
+        id="experience">
+        <div class="max-w-7xl mx-auto space-y-12">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-4 border-b border-white/10">
+            <div>
+              <span class="font-label-micro text-label-micro text-outline uppercase tracking-widest">CHAPTER //
+                04</span>
+              <h2 class="font-headline-lg text-headline-lg font-bold text-primary tracking-tight mt-1">Work Experience
+              </h2>
+            </div>
+            <p class="font-label-code text-label-code text-outline">
+              Production engineering track record shipping AI and full-stack systems.
+            </p>
+          </div>
+
+          <!-- Detailed Role Cards Stack -->
+          <div class="space-y-6">
+
+            <!-- Role 1: WeCatchAI -->
+            <div
+              class="bg-surface-container-low/60 border border-white/10 rounded-2xl p-6 sm:p-8 hover:border-white/20 transition-all">
+              <div
+                class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-white/10">
+                <div>
+                  <div class="flex items-center gap-3">
+                    <h3 class="font-headline-sm text-xl font-bold text-primary">WeCatchAI</h3>
+                    <span
+                      class="bg-primary text-black font-label-micro font-bold px-2.5 py-0.5 rounded-full text-[10px] uppercase tracking-wider">
+                      Production Platform
+                    </span>
+                  </div>
+                  <div class="font-label-code text-sm text-neutral-300 mt-1">
+                    AI Full Stack Developer <span class="text-neutral-500">· Remote</span>
+                  </div>
+                </div>
+                <div
+                  class="font-label-code text-xs text-primary font-bold bg-white/5 border border-white/10 px-3 py-1.5 rounded-full w-max">
+                  Dec 2025 — Jul 2026
+                </div>
+              </div>
+              <ul class="mt-5 space-y-2.5 font-body-md text-sm text-neutral-300 leading-relaxed list-disc list-inside">
+                <li><strong class="text-white">AI Text Humanizer:</strong> Built an AI Text Humanizer feature using LLMs
+                  and human-rewrite pipelines to transform AI-generated content into natural, undetectable human writing
+                  — directly improving platform retention and user trust.</li>
+                <li><strong class="text-white">Refer &amp; Earn System:</strong> Implemented a Refer &amp; Earn system
+                  end-to-end on the WeCatchAI platform — referral tracking, reward logic, and user dashboard
+                  integration.</li>
+                <li><strong class="text-white">Threaded Discuss Module:</strong> Developed a full Discuss (social
+                  comment) module with threaded comments, reactions, and real-time UI — similar to social media feed
+                  interactions.</li>
+                <li><strong class="text-white">RBAC Security:</strong> Implemented role-based access control (RBAC),
+                  distinguishing admin and regular user permissions across platform features to strengthen application
+                  security.</li>
+                <li><strong class="text-white">Workflow Automation:</strong> Automated notification and alert workflows
+                  using Microsoft Power Automate to streamline internal operational processes.</li>
+                <li><strong class="text-white">System Reliability:</strong> Resolved critical race condition bugs and
+                  authentication flow issues, improving system reliability under concurrent load.</li>
+                <li><strong class="text-white">UI/UX Polish:</strong> Delivered iterative UI/UX improvements across core
+                  product pages, improving usability and visual consistency.</li>
+              </ul>
+            </div>
+
+            <!-- Role 2: Freelancer (Upwork) -->
+            <div
+              class="bg-surface-container-low/60 border border-white/10 rounded-2xl p-6 sm:p-8 hover:border-white/20 transition-all">
+              <div
+                class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-white/10">
+                <div>
+                  <div class="flex items-center gap-3">
+                    <h3 class="font-headline-sm text-xl font-bold text-primary">Freelancer (Upwork)</h3>
+                    <span
+                      class="bg-white/10 text-neutral-300 font-label-micro font-semibold px-2.5 py-0.5 rounded-full text-[10px] uppercase tracking-wider">
+                      Client Projects
+                    </span>
+                  </div>
+                  <div class="font-label-code text-sm text-neutral-300 mt-1">
+                    AI Software Developer <span class="text-neutral-500">· Remote</span>
+                  </div>
+                </div>
+                <div
+                  class="font-label-code text-xs text-neutral-300 bg-white/5 border border-white/10 px-3 py-1.5 rounded-full w-max">
+                  Feb 2025 — Jul 2025
+                </div>
+              </div>
+              <ul class="mt-5 space-y-2.5 font-body-md text-sm text-neutral-300 leading-relaxed list-disc list-inside">
+                <li><strong class="text-white">Production AI Applications:</strong> Delivered production-ready AI
+                  applications including an AI Resume Matcher, Meeting Scheduler Voice Agent, and personalized LLM
+                  chatbot assistants using FastAPI and OpenAI/Gemini.</li>
+                <li><strong class="text-white">Scalable REST APIs:</strong> Built scalable REST APIs integrating Whisper
+                  STT, FAISS vector search, and custom NLP pipelines for intent detection and relevance scoring.</li>
+                <li><strong class="text-white">OAuth Integrations:</strong> Implemented OAuth integrations for LinkedIn
+                  posting, Google Drive/Dropbox file automation, and HubSpot CRM connectivity.</li>
+              </ul>
+            </div>
+
+            <!-- Role 3: Angstromers Engineering Solutions -->
+            <div
+              class="bg-surface-container-low/60 border border-white/10 rounded-2xl p-6 sm:p-8 hover:border-white/20 transition-all">
+              <div
+                class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-white/10">
+                <div>
+                  <div class="flex items-center gap-3">
+                    <h3 class="font-headline-sm text-xl font-bold text-primary">Angstromers Engineering Solutions</h3>
+                    <span
+                      class="bg-white/10 text-neutral-300 font-label-micro font-semibold px-2.5 py-0.5 rounded-full text-[10px] uppercase tracking-wider">
+                      AI &amp; Embedded
+                    </span>
+                  </div>
+                  <div class="font-label-code text-sm text-neutral-300 mt-1">
+                    Trainee Engineer – AI &amp; Embedded Systems <span class="text-neutral-500">· Bengaluru</span>
+                  </div>
+                </div>
+                <div
+                  class="font-label-code text-xs text-neutral-400 bg-white/5 border border-white/10 px-3 py-1.5 rounded-full w-max">
+                  Jun 2024 — Feb 2025
+                </div>
+              </div>
+              <ul class="mt-5 space-y-2.5 font-body-md text-sm text-neutral-300 leading-relaxed list-disc list-inside">
+                <li><strong class="text-white">Vision &amp; Microcontrollers:</strong> Developed AI-based camera vision
+                  systems and microcontroller-integrated models using Arduino, Python, and OpenCV.</li>
+                <li><strong class="text-white">Corporate Training:</strong> Trained 30+ students and professionals at
+                  Mercedes-Benz on AI fundamentals, real-time speech/image processing, and edge device model
+                  integration.</li>
+                <li><strong class="text-white">Benchmarking:</strong> Conducted model accuracy and performance
+                  benchmarking across edge deployment environments.</li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. SEPARATE EDUCATION, ACHIEVEMENTS & CERTIFICATIONS SECTION -->
+      <section
+        class="w-full px-gutter-mobile md:px-margin py-12 md:py-space-xl bg-surface-dim border-b border-outline-variant/20 scroll-mt-24"
+        id="education">
+        <div class="max-w-7xl mx-auto space-y-12">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-4 border-b border-white/10">
+            <div>
+              <span class="font-label-micro text-label-micro text-outline uppercase tracking-widest">CHAPTER //
+                05</span>
+              <h2
+                class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg font-bold text-primary tracking-tight mt-1">
+                Education &amp; Achievements</h2>
+            </div>
+            <p class="font-label-code text-label-code text-outline">
+              Academic foundation, community leadership, and industry certifications.
+            </p>
+          </div>
+
+          <!-- Education Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+            <!-- Degree 1 -->
+            <div
+              class="bg-surface-container-low/60 border border-white/10 rounded-2xl p-7 flex flex-col justify-between hover:border-white/20 transition-all">
+              <div>
+                <div class="flex items-center justify-between pb-3 border-b border-white/10">
+                  <span class="font-label-code text-xs uppercase tracking-wider text-primary font-bold">BACHELOR OF
+                    ENGINEERING</span>
+                  <span
+                    class="bg-primary text-black font-label-micro font-bold px-2 py-0.5 rounded-full text-[10px]">CGPA:
+                    8.4 / 10</span>
+                </div>
+                <h3 class="font-headline-sm text-lg font-bold text-primary mt-4">Cambridge Institute of Technology</h3>
+                <div class="font-label-code text-xs text-neutral-300 mt-1">Electronics &amp; Communication Engineering ·
+                  Bangalore</div>
+                <p class="font-body-md text-sm text-on-surface-variant mt-3 leading-relaxed">
+                  Core coursework and lab specializations in embedded architectures, microcontroller integration,
+                  AI-driven signal processing, VLSI design, and cloud backend engineering.
+                </p>
+              </div>
+              <div
+                class="mt-6 pt-3 border-t border-white/10 font-label-micro text-outline text-xs flex justify-between">
+                <span>GRADUATION: 2025</span>
+                <span>2021 — 2025</span>
+              </div>
+            </div>
+
+            <!-- Pre-University -->
+            <div
+              class="bg-surface-container-low/60 border border-white/10 rounded-2xl p-7 flex flex-col justify-between hover:border-white/20 transition-all">
+              <div>
+                <div class="flex items-center justify-between pb-3 border-b border-white/10">
+                  <span
+                    class="font-label-code text-xs uppercase tracking-wider text-neutral-400 font-bold">PRE-UNIVERSITY
+                    EDUCATION</span>
+                  <span
+                    class="bg-white/10 text-white font-label-micro font-bold px-2 py-0.5 rounded-full text-[10px]">SCORE:
+                    89%</span>
+                </div>
+                <h3 class="font-headline-sm text-lg font-bold text-primary mt-4">BVVS Independent PU College</h3>
+                <div class="font-label-code text-xs text-neutral-300 mt-1">Physics, Mathematics &amp; Computer Science ·
+                  Bagalkot</div>
+                <p class="font-body-md text-sm text-on-surface-variant mt-3 leading-relaxed">
+                  Pre-university education with strong foundation in analytical problem solving, discrete mathematics,
+                  and algorithmic computer programming.
+                </p>
+              </div>
+              <div
+                class="mt-6 pt-3 border-t border-white/10 font-label-micro text-outline text-xs flex justify-between">
+                <span>CLASS 12</span>
+                <span>2019 — 2021</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Achievements & Community Row -->
+          <div class="p-6 rounded-2xl bg-white/[0.02] border border-white/10" id="achievements">
+            <span class="font-label-micro text-outline uppercase tracking-widest block mb-4">ACHIEVEMENTS &amp;
+              COMMUNITY LEADERSHIP</span>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div
+                class="flex items-start gap-4 p-5 rounded-xl bg-surface-container-lowest border border-white/10 hover:border-white/25 transition-all">
+                <span class="material-symbols-outlined text-primary text-[26px] shrink-0 mt-0.5">groups</span>
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between gap-2 flex-wrap">
+                    <div class="font-label-code text-sm text-primary font-bold">Volunteer — StartupParty Community</div>
+                    <span
+                      class="bg-primary text-black font-label-micro font-bold px-2 py-0.5 rounded-full text-[10px] uppercase">Bangalore</span>
+                  </div>
+                  <p class="font-body-md text-xs text-neutral-300 leading-relaxed">
+                    Volunteered at StartupParty community meetups in Bangalore — connecting with early-stage founders,
+                    product builders, and emerging techies to foster collaboration and exchange product &amp; AI ideas.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="flex items-start gap-4 p-5 rounded-xl bg-surface-container-lowest border border-white/10 hover:border-white/25 transition-all">
+                <span class="material-symbols-outlined text-primary text-[26px] shrink-0 mt-0.5">co_present</span>
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between gap-2 flex-wrap">
+                    <div class="font-label-code text-sm text-primary font-bold">Corporate AI Trainer — Mercedes-Benz
+                    </div>
+                    <span
+                      class="bg-white/10 text-white font-label-micro font-bold px-2 py-0.5 rounded-full text-[10px] uppercase">30+
+                      Trained</span>
+                  </div>
+                  <p class="font-body-md text-xs text-neutral-300 leading-relaxed">
+                    Conducted hands-on sessions for 30+ students and professionals at Mercedes-Benz (via Angstromers) on
+                    AI fundamentals, real-time speech/image processing, and edge deployment.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certifications Row -->
+          <div class="p-6 rounded-2xl bg-white/[0.02] border border-white/10">
+            <span class="font-label-micro text-outline uppercase tracking-widest block mb-4">INDUSTRY
+              CERTIFICATIONS</span>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="flex items-center gap-3 p-4 rounded-xl bg-surface-container-lowest border border-white/10">
+                <span class="material-symbols-outlined text-primary text-[24px]">verified</span>
+                <div>
+                  <div class="font-label-code text-sm text-primary font-bold">Software Engineering</div>
+                  <div class="font-label-micro text-neutral-400 mt-0.5">HP Enterprise (Forage)</div>
+                </div>
+              </div>
+              <div class="flex items-center gap-3 p-4 rounded-xl bg-surface-container-lowest border border-white/10">
+                <span class="material-symbols-outlined text-primary text-[24px]">workspace_premium</span>
+                <div>
+                  <div class="font-label-code text-sm text-primary font-bold">CameraVision &amp; AI Fundamentals</div>
+                  <div class="font-label-micro text-neutral-400 mt-0.5">Microsoft Azure AI Fundamentals</div>
+                </div>
+              </div>
+            </div>
+          </div>
 
         </div>
+      </section>
 
-      </article>
-
-
-
-      <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="resume">
-
-        <header>
-          <h2 class="h2 article-title">Resume</h2>
-        </header>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Education</h3>
+      <!-- 7. CONTACT SECTION -->
+      <section
+        class="w-full px-gutter-mobile md:px-margin py-12 md:py-space-xl bg-surface-dim border-b border-outline-variant/20 scroll-mt-24"
+        id="contact">
+        <div class="max-w-4xl mx-auto space-y-10">
+          <div>
+            <span class="font-label-micro text-label-micro text-outline uppercase tracking-widest">CHAPTER // 06</span>
+            <h2 class="font-headline-lg text-headline-lg font-bold text-primary tracking-tight mt-1">Let's talk.</h2>
+            <p class="font-body-md text-on-surface-variant mt-2">
+              Open to Product Management roles, AI full-stack builds, agentic workflows, and zero-to-one product
+              collaborations.
+            </p>
           </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Cambridge Institute of Technology</h4>
-
-              <span>2021 — 2025</span>
-
-              <p class="timeline-text">
-                Currently pursuing a Bachelor's degree in Electronics and Communication Engineering, developing expertise in embedded systems, PCB design, and AI-driven technologies. 
-                Gained hands-on experience in programming, circuit design, and cloud computing, preparing for innovative solutions in the tech industry.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">BVVS Independent Pu College</h4>
-
-              <span>2019 — 2021</span>
-
-              <p class="timeline-text">
-                Completed pre-university education with a strong focus on physics, mathematics, and computer science. 
-                Developed analytical thinking, problem-solving skills, and a passion for technology, which laid the foundation for my engineering career.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Art and Cultural High School</h4>
-
-              <span>2018 — 2019</span>
-
-              <p class="timeline-text">
-                Completed secondary education with a strong foundation in science and mathematics.
-                Actively participated in technical and extracurricular activities, fostering an early interest in engineering and innovation.
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="skill">
-  
-            <h3 class="h3 skills-title">My skills</h3>
-  
-            <ul class="skills-list content-card">
-  
-              <li class="skills-item">
-  
-                <div class="title-wrapper">
-                  <h5 class="h5">Python</h5>
-                  <data value="80">80%</data>
-                </div>
-  
-                <div class="skill-progress-bg">
-                  <div class="skill-progress-fill" style="width: 80%;"></div>
-                </div>
-  
-              </li>
-  
-              <li class="skills-item">
-  
-                <div class="title-wrapper">
-                  <h5 class="h5">C/C++</h5>
-                  <data value="70">70%</data>
-                </div>
-  
-                <div class="skill-progress-bg">
-                  <div class="skill-progress-fill" style="width: 70%;"></div>
-                </div>
-  
-              </li>
-  
-              <li class="skills-item">
-  
-                <div class="title-wrapper">
-                  <h5 class="h5">Matlab</h5>
-                  <data value="90">70%</data>
-                </div>
-  
-                <div class="skill-progress-bg">
-                  <div class="skill-progress-fill" style="width: 70%;"></div>
-                </div>
-  
-              </li>
-  
-              <li class="skills-item">
-  
-                <div class="title-wrapper">
-                  <h5 class="h5">Digital Marketing</h5>
-                  <data value="50">60%</data>
-                </div>
-  
-                <div class="skill-progress-bg">
-                  <div class="skill-progress-fill" style="width: 60%;"></div>
-                </div>
-  
-              </li>
-
-              <li class="skills-item">
-  
-                <div class="title-wrapper">
-                  <h5 class="h5">Arduino Design & IDE</h5>
-                  <data value="50">50%</data>
-                </div>
-  
-                <div class="skill-progress-bg">
-                  <div class="skill-progress-fill" style="width: 50%;"></div>
-                </div>
-  
-              </li>
-
-              <li class="skills-item">
-  
-                <div class="title-wrapper">
-                  <h5 class="h5">HTML & CSS</h5>
-                  <data value="50">60%</data>
-                </div>
-  
-                <div class="skill-progress-bg">
-                  <div class="skill-progress-fill" style="width: 60%;"></div>
-                </div>
-  
-              </li>
-
-              <li class="skills-item">
-  
-                <div class="title-wrapper">
-                  <h5 class="h5">Github</h5>
-                  <data value="50">80%</data>
-                </div>
-  
-                <div class="skill-progress-bg">
-                  <div class="skill-progress-fill" style="width: 80%;"></div>
-                </div>
-  
-              </li>
-
-              <h1 style="text-align: center;color: white;">You can download my resume here</h1>
-
-              <div style="text-align: center;">
-              <a href="./assets/docs/Poojit_Jagadeesh_Nagaloti-CV.pdf" download class="download-btn">
-                 Download Resume
-              </a>
+          <!-- Minimal Editorial Form with border-b inputs -->
+          <form class="space-y-8" id="contact-form">
+            <input type="hidden" name="access_key" value="96161d9f-19e6-45ba-8c4d-c8b8ef2d699d" />
+            <input type="hidden" name="subject" value="New Portfolio Transmission for Poojit Nagaloti" />
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div class="space-y-2">
+                <label class="block font-label-code text-xs uppercase tracking-widest text-outline"
+                  for="contact-name">01 // Your Name</label>
+                <input id="contact-name" name="name"
+                  class="w-full bg-transparent border-0 border-b border-white/20 focus:border-white focus:outline-none py-3 text-primary font-body-md placeholder:text-outline/40 transition-colors"
+                  placeholder="e.g. Rahul Sharma" required="" type="text" />
               </div>
-
-              <style>
-               .download-btn {
-               display: inline-block;
-               padding: 12px 24px;
-               background: #ffcc80; /* Lighter orange */
-               color: #333; /* Dark text for contrast */
-               font-weight: bold;
-               border-radius: 8px;
-               text-decoration: none;
-               transition: 0.3s;
-               margin-top: 10px;
-               }
-
-               .download-btn:hover {
-                background: #ffb74d; /* Slightly darker on hover */
-               }   
-             </style>
-
-             </style>
-  
-            </ul>
-  
-        </section>
-
-      </article>
-
-      <!--
-        - #Projects
-      -->
-
-      <article class="projects" data-page="projects">
-
-        <header>
-          <h2 class="h2 article-title">Projects</h2>
-        </header>
-
-        <section class="projects">
-
-          <div class="filter-select-box">
-
-         <button class=" " data-select></button>
-
-          </div>
-
-          <ul class="project-list">
-
-            <li class="project-item active" data-filter-item data-category="web development">
-                <a href="https://github.com/mr-poojit/auto-dubbing.git" target="_blank" class="project-link">
-              
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-              
-                    <img src="./assets/images/P1.png" alt="Arrival" loading="lazy">
-                  </figure>
-              
-                  <h3 class="project-title">Auto Dubbing</h3>
-                  <p class="project-description">
-                    I am currently working on this project, it is the updated version of language translator with Video access and I'm trying to upgrade it to monitor single person speech into multiple language translation with a lip sync.
-                  </p>
-              
-                </a>
-              </li>
-              
-              <style>
-                .project-link {
-                  display: block;
-                  text-decoration: none;
-                  color: inherit;
-                  padding: 10px;
-                }
-              
-                .project-description {
-                  margin-top: 8px;
-                  font-size: 12px;
-                  color: white; /* White text color */
-                }
-              
-                .project-item {
-                  background: #222; /* Dark background */
-                  padding: 15px;
-                  border-radius: 10px;
-                  transition: transform 0.2s ease-in-out;
-                }
-              
-                .project-item:hover {
-                  transform: scale(1.05);
-                }
-              </style>
-              
-              <li class="project-item active" data-filter-item data-category="web development">
-                <a href="https://github.com/mr-poojit/real-time-language-translator.git" target="_blank" class="project-link">
-              
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-              
-                    <img src="./assets/images/P2.jpg" alt="Arrival" loading="lazy">
-                  </figure>
-              
-                  <h3 class="project-title">Language Translator</h3>
-                  <p class="project-description">
-                    This project provides a real-time speech-to-speech translation system in multiple languages. It captures English speech from a microphone, translates it into a set of target languages, and plays the translated text as audio. This can be useful for language learning, communication across language barriers, or real-time translation needs.
-                  </p>
-              
-                </a>
-              </li>
-              
-              <style>
-                .project-link {
-                  display: block;
-                  text-decoration: none;
-                  color: inherit;
-                  padding: 10px;
-                }
-              
-                .project-description {
-                  margin-top: 8px;
-                  font-size: 12px;
-                  color: white; /* White text color */
-                }
-              
-                .project-item {
-                  background: #222; /* Dark background */
-                  padding: 15px;
-                  border-radius: 10px;
-                  transition: transform 0.2s ease-in-out;
-                }
-              
-                .project-item:hover {
-                  transform: scale(1.05);
-                }
-              </style>
-
-              
-            <li class="project-item active" data-filter-item data-category="web development">
-                <a href="https://github.com/mr-poojit/real-time-language-translator.git" target="_blank" class="project-link">
-              
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-              
-                    <img src="./assets/images/P3.jpg" alt="VLSI" loading="lazy">
-                  </figure>
-              
-                  <h3 class="project-title">VLSI Automated Verification System</h3>
-                  <p class="project-description">
-                    This project of an automated system which detects and corrects the errors in the hardware description language(HDL) and also modifies it with the correct code automatically.
-                  </p>
-              
-                </a>
-              </li>
-              
-              <style>
-                .project-link {
-                  display: block;
-                  text-decoration: none;
-                  color: inherit;
-                  padding: 10px;
-                }
-              
-                .project-description {
-                  margin-top: 8px;
-                  font-size: 12px;
-                  color: white; /* White text color */
-                }
-              
-                .project-item {
-                  background: #222; /* Dark background */
-                  padding: 15px;
-                  border-radius: 10px;
-                  transition: transform 0.2s ease-in-out;
-                }
-              
-                .project-item:hover {
-                  transform: scale(1.05);
-                }
-              </style>
-            
-
-            <li class="project-item active" data-filter-item data-category="web development">
-                <a href="https://github.com/mr-poojit/kitti-object-detection-using-multisensor.git" target="_blank" class="project-link">
-              
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-              
-                    <img src="./assets/images/P4.jpg" alt="VLSI" loading="lazy">
-                  </figure>
-              
-                  <h3 class="project-title">Kitti Object Detection using Multisensor</h3>
-                  <p class="project-description">
-                    A project that detects the motion of object using LiDaR sensor and calculates the distance and width of the of the objects.
-                  </p>
-              
-                </a>
-              </li>
-              
-              <style>
-                .project-link {
-                  display: block;
-                  text-decoration: none;
-                  color: inherit;
-                  padding: 10px;
-                }
-              
-                .project-description {
-                  margin-top: 8px;
-                  font-size: 12px;
-                  color: white; /* White text color */
-                }
-              
-                .project-item {
-                  background: #222; /* Dark background */
-                  padding: 15px;
-                  border-radius: 10px;
-                  transition: transform 0.2s ease-in-out;
-                }
-              
-                .project-item:hover {
-                  transform: scale(1.05);
-                }
-              </style>
-            
-
-            <li class="project-item active" data-filter-item data-category="web development">
-                <a href="https://github.com/mr-poojit/heat-maps.git" target="_blank" class="project-link">
-              
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-              
-                    <img src="./assets/images/P5.jpg" alt="VLSI" loading="lazy">
-                  </figure>
-              
-                  <h3 class="project-title">Noise Pollution Detection using HeatMaps</h3>
-                  <p class="project-description">
-                    This project uses the YOLO (You Only Look Once) object detection model to identify cars in video frames and generates a heatmap visualization based on object occurrences.
-                  </p>
-              
-                </a>
-              </li>
-              
-              <style>
-                .project-link {
-                  display: block;
-                  text-decoration: none;
-                  color: inherit;
-                  padding: 10px;
-                }
-              
-                .project-description {
-                  margin-top: 8px;
-                  font-size: 12px;
-                  color: white; /* White text color */
-                }
-              
-                .project-item {
-                  background: #222; /* Dark background */
-                  padding: 15px;
-                  border-radius: 10px;
-                  transition: transform 0.2s ease-in-out;
-                }
-              
-                .project-item:hover {
-                  transform: scale(1.05);
-                }
-              </style>
-
-            <li class="project-item active" data-filter-item data-category="web development">
-                <a href="https://github.com/mr-poojit/Chat_bot_like_CHATGPT.git" target="_blank" class="project-link">
-              
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-              
-                    <img src="./assets/images/P6.jpg" alt="Arrival" loading="lazy">
-                  </figure>
-              
-                  <h3 class="project-title">ChatGPT Clone</h3>
-                  <p class="project-description">
-                    A simple chat bot which works like a chatgpt and it'll give the accurate information for your given prompt.
-                  </p>
-              
-                </a>
-              </li>
-              
-              <style>
-                .project-link {
-                  display: block;
-                  text-decoration: none;
-                  color: inherit;
-                  padding: 10px;
-                }
-              
-                .project-description {
-                  margin-top: 8px;
-                  font-size: 14px;
-                  color: white; /* White text color */
-                }
-              
-                .project-item {
-                  background: #222; /* Dark background */
-                  padding: 15px;
-                  border-radius: 10px;
-                  transition: transform 0.2s ease-in-out;
-                }
-              
-                .project-item:hover {
-                  transform: scale(1.05);
-                }
-              </style>
-
-              <li class="project-item active" data-filter-item data-category="web development">
-                <a href="https://github.com/mr-poojit/Image-recognition.git" target="_blank" class="project-link">
-              
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-              
-                    <img src="./assets/images/P7.webp" alt="Arrival" loading="lazy">
-                  </figure>
-              
-                  <h3 class="project-title">Image Recognition</h3>
-                  <p class="project-description">
-                    Image recognition uses AI and deep learning to identify objects and patterns in images, enabling applications like facial recognition and autonomous vehicles. 🚀
-                  </p>
-              
-                </a>
-              </li>
-              
-              <style>
-                .project-link {
-                  display: block;
-                  text-decoration: none;
-                  color: inherit;
-                  padding: 10px;
-                }
-              
-                .project-description {
-                  margin-top: 8px;
-                  font-size: 14px;
-                  color: white; /* White text color */
-                }
-              
-                .project-item {
-                  background: #222; /* Dark background */
-                  padding: 15px;
-                  border-radius: 10px;
-                  transition: transform 0.2s ease-in-out;
-                }
-              
-                .project-item:hover {
-                  transform: scale(1.05);
-                }
-              </style>
-              
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-      <!--
-        - #Experience
-      -->
-
-     <article class="experience" data-page="experience">
-
-        <header>
-          <h2 class="h2 article-title">Experience</h2>
-        </header>
-
-        <section class="timeline">
-
-            <div class="title-wrapper">
-              <div class="icon-box">
-                <ion-icon name="book-outline"></ion-icon>
+              <div class="space-y-2">
+                <label class="block font-label-code text-xs uppercase tracking-widest text-outline"
+                  for="contact-email">02 // Email Address</label>
+                <input id="contact-email" name="email"
+                  class="w-full bg-transparent border-0 border-b border-white/20 focus:border-white focus:outline-none py-3 text-primary font-body-md placeholder:text-outline/40 transition-colors"
+                  placeholder="name@domain.com" required="" type="email" />
               </div>
-  
-              <h3 class="h3"></h3>
             </div>
-  
-            <ol class="timeline-list">
-
-                <li class="timeline-item">
-                  <h4 class="h4 timeline-item-title">Trainee Engineer</h4>
-                  <span>2024 — Present</span>
-                  <ul class="timeline-text">
-                    <li><strong>Assist in Design & Development:</strong> Support senior engineers in designing, developing, and testing products, embedded systems, or communication networks.</li>
-                    <li><strong>Technical Documentation:</strong> Prepare and maintain technical drawings, blueprints, specifications, and engineering reports.</li>
-                    <li><strong>Research & Analysis:</strong> Conduct feasibility studies, performance analysis, and technical research to support engineering projects.</li>
-                    <li><strong>Testing & Validation:</strong> Assist in system testing, debugging, and validation to ensure compliance with design requirements.</li>
-                    <li><strong>Issue Identification & Reporting:</strong> Document and report any technical issues, discrepancies, or risks encountered during work.</li>
-                    <li><strong>Compliance & Process Improvement:</strong> Ensure adherence to industry standards and contribute to process improvements in engineering workflows.</li>
-                  </ul>
-                </li>
-              
-                <li class="timeline-item">
-                  <h4 class="h4 timeline-item-title">Junior Consultant</h4>
-                  <span>05/2024 — 11/2024</span>
-                  <ul class="timeline-text">
-                    <li><strong>Conducted industry research:</strong> Analyzed market trends, emerging technologies, and consumer behavior to identify business opportunities.</li>
-                    <li><strong>Competitor analysis:</strong> Researched competitor strategies, strengths, and weaknesses to refine business positioning.</li>
-                    <li><strong>Market research & trend analysis:</strong> Collected and analyzed data to identify market gaps, customer needs, and growth opportunities.</li>
-                    <li><strong>Keyword research & SEO optimization:</strong> Identified relevant keywords and optimized website content to improve search engine rankings.</li>
-                    <li><strong>Performance monitoring:</strong> Tracked key metrics like traffic, conversions, and engagement to evaluate campaign success.</li>
-                    <li><strong>Strategy optimization:</strong> Adjusted marketing and SEO strategies based on performance insights to maximize effectiveness.</li>
-                  </ul>
-                </li>
-              
-              </ol>
-              
-              <style>
-                .timeline-list {
-                  list-style-type: none;
-                  padding-left: 0;
-                }
-              
-                .timeline-item {
-                  margin-bottom: 20px;
-                  font-size: 1rem;
-                  line-height: 1.5;
-                }
-              
-                .timeline-text {
-                  list-style-type: disc;
-                  padding-left: 20px;
-                }
-              
-                .timeline-text li {
-                  margin-bottom: 5px;
-                }
-              
-                .timeline-item-title {
-                  font-size: 1.2rem;
-                  font-weight: bold;
-                }
-              </style>
-              
-  
-        </section>
-
-      </article>
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-        <section class="contact-form">
-
-          <h3 class="h3 form-title">Contact Form</h3>
-
-          <form action="poojitnagaloti611@gmail.com" class="form" data-form>
-
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
+            <div class="space-y-2">
+              <label class="block font-label-code text-xs uppercase tracking-widest text-outline"
+                for="contact-message">03 // Project Description / Transmission</label>
+              <textarea id="contact-message" name="message"
+                class="w-full bg-transparent border-0 border-b border-white/20 focus:border-white focus:outline-none py-3 text-primary font-body-md placeholder:text-outline/40 resize-none transition-colors"
+                placeholder="Brief scope, throughput requirements, or architectural objectives..." required=""
+                rows="3"></textarea>
             </div>
-
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
-
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
-            </button>
-
+            <p class="hidden font-label-code text-xs text-error" id="contact-error"></p>
+            <div class="pt-4 flex items-center justify-between flex-wrap gap-4">
+              <div class="font-label-micro text-outline uppercase tracking-wider">
+                [ ENCRYPTION: TLS 1.3 / E2E ]
+              </div>
+              <button
+                class="group inline-flex items-center gap-3 bg-primary text-black hover:bg-neutral-200 disabled:opacity-60 disabled:cursor-not-allowed font-label-code text-label-code font-semibold px-8 py-4 rounded-full transition-all duration-300 shadow-xl active:scale-95"
+                id="contact-submit-btn" type="submit">
+                <span id="contact-submit-label">Send transmission</span>
+                <span
+                  class="group-hover:translate-x-1 group-hover:-translate-y-0.5 transition-transform duration-200">↗</span>
+              </button>
+            </div>
           </form>
+        </div>
+      </section>
+      <!-- 7. FOOTER (MANDATORY & SIGNATURE ELEMENT) -->
+      <footer class="w-full bg-[#000000] text-white flex flex-col">
+        <!-- Part A: Link Area -->
+        <div class="w-full px-gutter-mobile md:px-margin pt-16 pb-12 border-b border-white/10">
+          <div class="max-w-7xl mx-auto space-y-16">
+            <!-- 3-Column Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12">
+              <!-- Col 1: Wordmark & Role -->
+              <div class="md:col-span-6 lg:col-span-4 space-y-4">
+                <div class="font-headline-md font-bold tracking-tight text-white text-3xl">Poojit.</div>
+                <p class="font-body-md text-neutral-400 text-sm max-w-xs leading-relaxed">
+                  AI Full Stack Developer &amp; Product-Minded Engineer based in Bangalore, India.
+                </p>
+                <div class="font-label-micro text-outline-variant pt-2">
+                  LOC: Bangalore, Karnataka, India
+                </div>
+              </div>
+              <!-- Col 2: Explore Clean 2-column links -->
+              <div class="md:col-span-6 lg:col-span-4 space-y-4">
+                <span class="font-label-micro text-label-micro text-outline uppercase tracking-widest">Explore</span>
+                <div class="grid grid-cols-2 gap-y-3 font-label-code text-label-code text-neutral-300">
+                  <a class="hover:text-white transition-colors" href="#about">About</a>
+                  <a class="hover:text-white transition-colors" href="#projects">Projects</a>
+                  <a class="hover:text-white transition-colors" href="#skills">Skills</a>
+                  <a class="hover:text-white transition-colors" href="#experience">Experience</a>
+                  <a class="hover:text-white transition-colors" href="#education">Education</a>
+                  <a class="hover:text-white transition-colors" href="./assets/docs/Poojit_AI_FullStack_Resume.pdf"
+                    download>Resume</a>
+                  <a class="hover:text-white transition-colors" href="#contact">Contact</a>
+                </div>
+              </div>
+              <!-- Col 3: Get in touch -->
+              <div class="md:col-span-12 lg:col-span-4 space-y-4">
+                <span class="font-label-micro text-label-micro text-outline uppercase tracking-widest">Get in
+                  touch</span>
+                <div>
+                  <a class="group inline-flex items-center gap-2 font-headline-sm text-base sm:text-lg xl:text-xl font-bold text-white hover:text-neutral-300 transition-colors break-all sm:break-normal"
+                    href="mailto:poojitnagaloti611@gmail.com">
+                    <span>poojitnagaloti611@gmail.com</span>
+                    <span
+                      class="group-hover:rotate-45 transition-transform duration-300 inline-block font-label-code shrink-0">↗</span>
+                  </a>
+                </div>
+                <div class="flex items-center gap-3 pt-3">
+                  <a href="https://github.com/mr-poojit" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
+                    title="GitHub"
+                    class="w-9 h-9 rounded-full bg-white/10 hover:bg-white text-white hover:text-black flex items-center justify-center transition-all border border-white/10">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+                    </svg>
+                  </a>
+                  <a href="https://www.linkedin.com/in/poojit-jagadeesh-nagaloti-a0553323b/" target="_blank"
+                    rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"
+                    class="w-9 h-9 rounded-full bg-white/10 hover:bg-white text-white hover:text-black flex items-center justify-center transition-all border border-white/10">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                    </svg>
+                  </a>
+                  <a href="https://x.com/PoojitNagaloti" target="_blank" rel="noopener noreferrer"
+                    aria-label="X (Twitter)" title="X (Twitter)"
+                    class="w-9 h-9 rounded-full bg-white/10 hover:bg-white text-white hover:text-black flex items-center justify-center transition-all border border-white/10">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" />
+                    </svg>
+                  </a>
+                  <a href="https://www.instagram.com/poojit_n_" target="_blank" rel="noopener noreferrer"
+                    aria-label="Instagram" title="Instagram"
+                    class="w-9 h-9 rounded-full bg-white/10 hover:bg-white text-white hover:text-black flex items-center justify-center transition-all border border-white/10">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                    </svg>
+                  </a>
+                </div>
+                <div class="font-label-micro text-neutral-500 pt-3">© 2026 Poojit Nagaloti. All rights reserved.</div>
+              </div>
+            </div>
+            <!-- Bottom Row: Large "See you around." & Back to top -->
+            <div class="pt-8 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
+              <div class="text-[clamp(1.8rem,4.5vw,4rem)] font-light text-neutral-300 tracking-tight leading-none">
+                See you around.
+              </div>
+              <button
+                class="group inline-flex items-center gap-2 font-label-code text-label-code text-neutral-300 hover:text-white transition-colors px-4 py-2 rounded-full border border-white/15 hover:border-white/40"
+                onclick="window.scrollTo({ top: 0, behavior: 'smooth' });" type="button">
+                <span>Back to top</span>
+                <span class="group-hover:-translate-y-1 transition-transform duration-200">↑</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Part B: Signature White Band — Full-Width POOJIT + Right-Side Vector Portrait + Full-Width Drifting Code & Product Goals -->
+        <div class="w-full bg-white text-black relative overflow-hidden pt-6 sm:pt-10 pb-0">
+          <!-- Ambient Drifting Code & Product Goals Stream covering full width up to portrait -->
+          <div
+            class="absolute inset-0 pointer-events-none select-none opacity-[0.085] font-label-code text-[11px] sm:text-xs text-black overflow-hidden leading-relaxed z-0">
+            <div class="animate-code-drift w-full px-4 sm:px-8 md:px-12">
+              <div class="grid grid-cols-1 lg:grid-cols-2 gap-x-10 gap-y-4 w-full">
+                <pre class="whitespace-pre-wrap font-label-code m-0">// PRODUCT STRATEGY // NORTH STAR: USER RETENTION &amp; VALUE DELIVERY
+const productVision = "Turn ambiguous user pain points into clear PRDs &amp; shippable AI systems.";
+PRD.spec({ goal: "0 -&gt; 1 Launch", metric: "Activation + Retention", owners: ["Product", "Eng", "Design"] });
+prioritizeBacklog(RICE_SCORE, userDiscoveryInterviews, funnelTelemetry);
+// "Build what users actually need. Measure why it works."
+async function shipFeature(hypothesis) {
+  const prd = await writePRD({ problem: hypothesis.pain, scope: "MVP", kpi: "Retention" });
+  const pipeline = await langgraph.orchestrate({ parse: true, match: true, score: true });
+  return iterateWithUserFeedback(prd, pipeline.metrics);
+}
+// PRODUCT GOALS: EMPATHY · CLARITY · VELOCITY · DATA-DRIVEN DECISIONS</pre>
+                <pre class="whitespace-pre-wrap font-label-code m-0 hidden lg:block">// EXECUTION PIPELINE // FASTAPI · LANGGRAPH · FAISS · SQL · RBAC
+const roadmapGoals = ["AI Text Humanizer", "Refer &amp; Earn Loop", "Discuss Social Feed", "Voice Receptionist"];
+if (userFriction &gt; threshold) { simplifyUserFlow(); shipIteration(); measureImpact(); }
+// "Bridge hardware, AI models, and business strategy for real-world impact."
+const metrics = { retention: "+38%", latency: "&lt;120ms", delivery: "PRD -&gt; Production" };
+while (building) { listenToFounders(); talkToUsers(); refineBacklog(); deploy(); }
+// COMMUNITY // STARTUPPARTY BANGALORE · FOUNDERS · PRODUCT BUILDERS · TECHIES</pre>
+              </div>
+              <div class="grid grid-cols-1 lg:grid-cols-2 gap-x-10 gap-y-4 w-full mt-4">
+                <pre class="whitespace-pre-wrap font-label-code m-0">// PRODUCT STRATEGY // NORTH STAR: USER RETENTION &amp; VALUE DELIVERY
+const productVision = "Turn ambiguous user pain points into clear PRDs &amp; shippable AI systems.";
+PRD.spec({ goal: "0 -&gt; 1 Launch", metric: "Activation + Retention", owners: ["Product", "Eng", "Design"] });
+prioritizeBacklog(RICE_SCORE, userDiscoveryInterviews, funnelTelemetry);
+// "Build what users actually need. Measure why it works."
+async function shipFeature(hypothesis) {
+  const prd = await writePRD({ problem: hypothesis.pain, scope: "MVP", kpi: "Retention" });
+  const pipeline = await langgraph.orchestrate({ parse: true, match: true, score: true });
+  return iterateWithUserFeedback(prd, pipeline.metrics);
+}
+// PRODUCT GOALS: EMPATHY · CLARITY · VELOCITY · DATA-DRIVEN DECISIONS</pre>
+                <pre class="whitespace-pre-wrap font-label-code m-0 hidden lg:block">// EXECUTION PIPELINE // FASTAPI · LANGGRAPH · FAISS · SQL · RBAC
+const roadmapGoals = ["AI Text Humanizer", "Refer &amp; Earn Loop", "Discuss Social Feed", "Voice Receptionist"];
+if (userFriction &gt; threshold) { simplifyUserFlow(); shipIteration(); measureImpact(); }
+// "Bridge hardware, AI models, and business strategy for real-world impact."
+const metrics = { retention: "+38%", latency: "&lt;120ms", delivery: "PRD -&gt; Production" };
+while (building) { listenToFounders(); talkToUsers(); refineBacklog(); deploy(); }
+// COMMUNITY // STARTUPPARTY BANGALORE · FOUNDERS · PRODUCT BUILDERS · TECHIES</pre>
+              </div>
+            </div>
+          </div>
 
-        </section>
-
-      </article>
-
+          <!-- Foreground Content: Full-Width POOJIT scaling right up to the Right-Side Vector Portrait -->
+          <div
+            class="relative z-10 w-full px-4 sm:px-8 md:px-12 min-h-[200px] sm:min-h-[300px] md:min-h-[390px] flex flex-row items-end justify-between gap-3 sm:gap-6">
+            <!-- Full-Footer POOJIT Name spanning all the way up to the portrait -->
+            <div class="flex-1 min-w-0 flex items-center justify-start self-center py-4">
+              <svg aria-label="POOJIT." class="w-full h-auto block select-none overflow-visible"
+                preserveAspectRatio="xMinYMid meet" role="img" viewBox="0 0 740 165">
+                <text fill="#D4D4D2" font-family="'Space Grotesk', sans-serif" font-size="182" font-weight="700"
+                  lengthAdjust="spacingAndGlyphs" letter-spacing="-7" textLength="730" x="0" y="144">POOJIT.</text>
+              </svg>
+            </div>
+            <!-- Right-Side Black & White Vector Portrait -->
+            <div class="shrink-0 w-28 sm:w-48 md:w-64 lg:w-[320px] xl:w-[360px] flex items-end justify-end self-end">
+              <img alt="Poojit Vector Portrait"
+                class="w-full h-auto object-contain mix-blend-multiply select-none pointer-events-none"
+                src="./assets/images/poojit-vector.jpg" />
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <!-- 8. CONTACT SUCCESS POPUP MODAL -->
+    <div class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden items-center justify-center p-4"
+      id="contact-success-modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+      <div
+        class="bg-surface-container-low border border-white/20 rounded-2xl w-full max-w-md shadow-2xl overflow-hidden flex flex-col">
+        <div class="p-4 border-b border-white/10 flex items-center justify-between bg-surface-container">
+          <div class="flex items-center gap-2">
+            <span class="inline-block w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+            <span class="font-label-code text-xs text-primary font-bold uppercase tracking-wider">TRANSMISSION //
+              CONFIRMED</span>
+          </div>
+          <button aria-label="Close Confirmation" class="text-outline hover:text-white p-1 rounded transition-colors"
+            id="close-contact-modal-x" type="button">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </button>
+        </div>
+        <div class="p-6 sm:p-7 space-y-5">
+          <div class="w-12 h-12 rounded-xl bg-primary text-black flex items-center justify-center shadow-lg">
+            <span class="material-symbols-outlined text-[26px]">mark_email_read</span>
+          </div>
+          <div class="space-y-2">
+            <h3 class="font-headline-sm text-2xl font-bold text-primary tracking-tight" id="contact-modal-title">Signal
+              received.</h3>
+            <p class="font-body-md text-sm text-neutral-300 leading-relaxed">
+              Your message has been sent to <strong class="text-white">Poojit</strong>. He might be chilling out
+              somewhere in the mountains or beaches right now — he'll get back to you in some time!
+            </p>
+          </div>
+          <div
+            class="p-3.5 rounded-xl bg-surface-container-lowest border border-white/10 font-label-code text-xs space-y-1.5">
+            <div class="flex justify-between gap-2">
+              <span class="text-outline">RECIPIENT</span>
+              <span class="text-primary truncate">poojitnagaloti611@gmail.com</span>
+            </div>
+            <div class="flex justify-between gap-2">
+              <span class="text-outline">STATUS</span>
+              <span class="text-white font-semibold">DELIVERED // QUEUED</span>
+            </div>
+          </div>
+          <button
+            class="w-full bg-primary text-black hover:bg-neutral-200 font-label-code text-xs font-bold uppercase tracking-wider py-3.5 rounded-full transition-colors active:scale-95"
+            id="close-contact-modal-btn" type="button">
+            Back to portfolio
+          </button>
+        </div>
+      </div>
     </div>
 
+    <!-- 9. ASK AI WIDGET INTERACTION OVERLAY MODAL -->
+    <div class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden items-center justify-center p-4" id="ai-modal">
+      <div
+        class="bg-surface-container-low border border-white/20 rounded-2xl w-full max-w-lg shadow-2xl overflow-hidden flex flex-col">
+        <!-- Modal Header -->
+        <div class="p-4 border-b border-white/10 flex items-center justify-between bg-surface-container">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[18px] text-primary">smart_toy</span>
+            <span class="font-label-code text-xs text-primary font-bold uppercase tracking-wider">
+              Poojit's AI Assistant
+            </span>
+          </div>
+          <button aria-label="Close Assistant" class="text-outline hover:text-white p-1 rounded transition-colors"
+            id="close-ai-modal-btn" type="button">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </button>
+        </div>
+        <!-- Chat Messages Scroll Area -->
+        <div class="p-5 space-y-4 max-h-80 overflow-y-auto font-body-md text-sm" id="ai-chat-body">
+          <div class="flex flex-col gap-1 items-start">
+            <span class="font-label-micro text-[10px] text-outline">AGENT // POOJIT_AI</span>
+            <div
+              class="bg-surface-container-highest/60 border border-white/10 p-3.5 rounded-xl text-neutral-200 leading-relaxed max-w-[90%]">
+              Hello! I am Poojit's resume assistant. Ask me anything about his experience at WeCatchAI, Upwork, or
+              Angstromers, his AI/Full-Stack projects, technical skills, or education. For anything outside his resume,
+              I'll connect you via email!
+            </div>
+          </div>
+        </div>
+        <!-- Input Bar -->
+        <form class="p-3 border-t border-white/10 bg-surface-container flex items-center gap-2" id="ai-chat-form">
+          <input
+            class="flex-1 bg-surface-container-lowest border border-white/15 rounded-lg px-3 py-2 text-xs text-primary focus:outline-none focus:border-white font-label-code"
+            id="ai-user-input" placeholder="Ask about experience, projects, or skills..." type="text" />
+          <button
+            class="bg-primary text-black px-3.5 py-2 rounded-lg font-label-code text-xs font-bold hover:bg-neutral-200 disabled:opacity-50 transition-colors"
+            id="ai-send-btn" type="submit">
+            Send
+          </button>
+        </form>
+        <!-- Disclaimer Footer -->
+        <div
+          class="px-4 py-2 bg-surface-container-lowest border-t border-white/5 font-label-micro text-[10px] text-outline text-center">
+          Grounded strictly in Poojit's resume · Direct mail: poojitnagaloti611@gmail.com
+        </div>
+      </div>
+    </div>
+    <!-- Interactive script: Contact Form Popup, Ask AI (.env Serverless Endpoint + Resume Fallback), Scroll Spy & Mobile Nav -->
+    <script>
+      (function initPortfolioInteractions() {
+        // Modal Helpers
+        const aiModal = document.getElementById('ai-modal');
+        const contactModal = document.getElementById('contact-success-modal');
+
+        const openModal = (modal, focusEl) => {
+          if (!modal) return;
+          modal.classList.remove('hidden');
+          modal.classList.add('flex');
+          if (focusEl) setTimeout(() => focusEl.focus(), 100);
+        };
+
+        const closeModal = (modal) => {
+          if (!modal) return;
+          modal.classList.add('hidden');
+          modal.classList.remove('flex');
+        };
+
+        const openAiModal = () => openModal(aiModal, document.getElementById('ai-user-input'));
+
+        // Close handlers
+        document.getElementById('close-ai-modal-btn')?.addEventListener('click', () => closeModal(aiModal));
+        document.getElementById('close-contact-modal-x')?.addEventListener('click', () => closeModal(contactModal));
+        document.getElementById('close-contact-modal-btn')?.addEventListener('click', () => closeModal(contactModal));
+
+        [aiModal, contactModal].forEach(modal => {
+          modal?.addEventListener('click', (e) => {
+            if (e.target === modal) closeModal(modal);
+          });
+        });
+
+        // Keydown shortcut ⌘K / Ctrl+K & Escape
+        window.addEventListener('keydown', (e) => {
+          if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+            e.preventDefault();
+            openAiModal();
+          }
+          if (e.key === 'Escape') {
+            closeModal(aiModal);
+            closeModal(contactModal);
+          }
+        });
+
+        // Safe Chat Bubble Renderer
+        const chatBody = document.getElementById('ai-chat-body');
+        const appendChatMessage = (role, text, id) => {
+          if (!chatBody) return null;
+          const wrap = document.createElement('div');
+          wrap.className = role === 'user' ? 'flex flex-col gap-1 items-end' : 'flex flex-col gap-1 items-start';
+          if (id) wrap.id = id;
+
+          const label = document.createElement('span');
+          label.className = 'font-label-micro text-[10px] text-outline';
+          label.textContent = role === 'user' ? 'USER' : 'AGENT // POOJIT_AI';
+
+          const bubble = document.createElement('div');
+          bubble.className = role === 'user'
+            ? 'bg-primary text-black font-medium p-3.5 rounded-xl max-w-[90%] whitespace-pre-wrap'
+            : 'bg-surface-container-highest/60 border border-white/10 p-3.5 rounded-xl text-neutral-200 leading-relaxed max-w-[90%] whitespace-pre-wrap';
+          bubble.textContent = text;
+
+          wrap.appendChild(label);
+          wrap.appendChild(bubble);
+          chatBody.appendChild(wrap);
+          chatBody.scrollTop = chatBody.scrollHeight;
+          return wrap;
+        };
+
+        // Local Resume Fallback (used when serverless /api/chat is unavailable on static preview)
+        const resumeFallbackReply = (query) => {
+          const q = query.toLowerCase().trim();
+          const replies = [];
+
+          if (/\b(where|based|location|located|city|live|lives|from|bangalore|bengaluru|contact|email|mail|phone|reach|hire|number)\b/.test(q)) {
+            replies.push("Poojit is based in Bangalore (Bengaluru), India. You can reach him directly at poojitnagaloti611@gmail.com or +91 9538212512.");
+          }
+          if (/\b(wecatchai|experience|work|worked|working|job|jobs|role|roles|upwork|freelance|freelancer|angstromers|company|companies|career)\b/.test(q)) {
+            replies.push("Poojit's work experience includes:\n• WeCatchAI (Dec 2025 – Jul 2026, Remote): AI Full Stack Developer — built the AI Text Humanizer, Refer & Earn system, threaded Discuss module, RBAC, and Power Automate workflows.\n• Freelancer on Upwork (Feb 2025 – Jul 2025, Remote): AI Software Developer — built AI Resume Matchers, Meeting Scheduler Voice Agents, FastAPI + Whisper + FAISS APIs, and OAuth integrations.\n• Angstromers Engineering Solutions (Jun 2024 – Feb 2025, Bengaluru): Trainee Engineer – AI & Embedded Systems — built Arduino/OpenCV vision systems and trained 30+ students & Mercedes-Benz professionals.");
+          }
+          if (/\b(project|projects|built|resume evaluation|voice receptionist|retell|spidy|reddit|sareeswati|dubbing|kitti|appointment)\b/.test(q)) {
+            replies.push("Poojit's key projects:\n• AI Resume Evaluation System (FastAPI, LangGraph, OpenAI GPT-3.5, FAISS, Whisper ASR)\n• AI Voice Receptionist Agent (RetellAI Conversational Flow, GPT-4o, FastAPI webhooks, Google Sheets & SMTP confirmation)\n• Spidy AI Voice Assistant (Vosk wake-word 'Hey Spidey', Ollama local LLaMA, modular automation)\n• Plus Reddit Persona Generator, Sareeswati Heaven, and AI Appointment Scheduler.");
+          }
+          if (/\b(skill|skills|stack|tech|technologies|framework|frameworks|language|languages|python|sql|mysql|product|prd|prds|tool|tools|aws|azure|react|fastapi|langgraph)\b/.test(q)) {
+            replies.push("Poojit's technical skills span:\n• Product & Analytics: PRD Writing, Requirement Gathering, Feature Scoping, Backlog Prioritisation.\n• AI Technologies: OpenAI GPT, Gemini, RAG Pipelines, FAISS, Whisper STT, HuggingFace, LlamaIndex, BERT.\n• Frameworks: FastAPI, LangGraph, LangChain, Streamlit, Flask, React, Node.js, TensorFlow.\n• Data & Languages: Python, SQL, MySQL, C, Java, HTML, CSS, C#, .NET.\n• Security & Tools: RBAC, Auth flows, GitHub, AWS, Azure, Cursor, Claude Code.");
+          }
+          if (/\b(education|edu|college|university|degree|b\.?e|cgpa|gpa|grade|grades|marks|cambridge|school|pu|bvvs|bagalkot|certif|certification|certifications|hp|forage|cameravision)\b/.test(q)) {
+            replies.push("Education & Certifications:\n• B.E. in Electronics & Communication Engineering — Cambridge Institute of Technology, Bangalore (2021–2025), CGPA: 8.4/10.\n• Class 12 — BVVS Independent PU College, Bagalkot (2019–2021), 89%.\n• Certifications: Software Engineering (HP Enterprise / Forage) & CameraVision (Microsoft Azure AI Fundamentals).");
+          }
+          if (/\b(achieve|achievement|achievements|volunteer|startupparty|startup|community|founder|founders|training|trained|mercedes)\b/.test(q)) {
+            replies.push("Achievements & Community:\n• Volunteer at StartupParty Community (Bangalore): Connects with startup founders, product builders, and new techies in Bangalore.\n• Corporate AI Trainer at Mercedes-Benz (via Angstromers): Trained 30+ students and professionals on AI fundamentals and edge device integration.");
+          }
+
+          if (replies.length > 0) {
+            return replies.join('\n\n');
+          }
+
+          if (/\b(hello|hi|hey|who are you|about poojit|who is poojit|summary|profile|intro|introduce|pm|product manager)\b/.test(q)) {
+            return "Poojit Jagadeesh Nagaloti is a product-minded AI Full Stack Developer with 1.5+ years of experience shipping AI-powered features, SQL, REST APIs, and LLM/agentic workflows (LangGraph, FastAPI, FAISS). He is also exploring Product Management to turn user needs into clear PRDs.";
+          }
+
+          return "That question goes beyond the details in Poojit's resume. Please reach out to him directly via email at poojitnagaloti611@gmail.com!";
+        };
+
+        // Ask AI Form Handler (Serverless /api/chat backed by .env + Resume Fallback)
+        const conversationHistory = [];
+        const aiForm = document.getElementById('ai-chat-form');
+        const aiInput = document.getElementById('ai-user-input');
+        const aiSendBtn = document.getElementById('ai-send-btn');
+
+        aiForm?.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const query = aiInput?.value.trim();
+          if (!query) return;
+
+          appendChatMessage('user', query);
+          aiInput.value = '';
+          if (aiSendBtn) aiSendBtn.disabled = true;
+
+          const loadingEl = appendChatMessage('assistant', 'Thinking...', 'ai-loading-msg');
+
+          try {
+            conversationHistory.push({ role: 'user', content: query });
+
+            let reply = '';
+            if (window.location.protocol !== 'file:') {
+              try {
+                const res = await fetch('/api/chat', {
+                  method: 'POST',
+                  headers: { 'Content-Type': 'application/json' },
+                  body: JSON.stringify({ messages: conversationHistory.slice(-8) })
+                });
+                if (res.ok) {
+                  const data = await res.json();
+                  reply = data?.reply?.trim() || '';
+                } else {
+                  console.warn('Ask AI /api/chat returned status:', res.status);
+                }
+              } catch (err) {
+                console.warn('Ask AI /api/chat unreachable, using resume fallback:', err?.message || err);
+              }
+            }
+
+            if (!reply) {
+              await new Promise(r => setTimeout(r, 300));
+              reply = resumeFallbackReply(query);
+            }
+
+            conversationHistory.push({ role: 'assistant', content: reply });
+            if (loadingEl) loadingEl.remove();
+            appendChatMessage('assistant', reply);
+          } catch (err) {
+            if (loadingEl) loadingEl.remove();
+            appendChatMessage('assistant', 'Unable to reach the AI service right now. For any questions, please email Poojit directly at poojitnagaloti611@gmail.com.');
+          } finally {
+            if (aiSendBtn) aiSendBtn.disabled = false;
+            aiInput?.focus();
+          }
+        });
+
+        // Contact Form AJAX Submission (No Page Redirect -> Shows Popup Modal)
+        const contactForm = document.getElementById('contact-form');
+        const contactSubmitBtn = document.getElementById('contact-submit-btn');
+        const contactSubmitLabel = document.getElementById('contact-submit-label');
+        const contactError = document.getElementById('contact-error');
+
+        contactForm?.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          if (contactError) contactError.classList.add('hidden');
+          if (contactSubmitBtn) contactSubmitBtn.disabled = true;
+          if (contactSubmitLabel) contactSubmitLabel.textContent = 'Sending transmission...';
+
+          try {
+            const formData = new FormData(contactForm);
+            const response = await fetch('https://api.web3forms.com/submit', {
+              method: 'POST',
+              headers: { 'Accept': 'application/json' },
+              body: formData
+            });
+            const result = await response.json();
+
+            if (response.ok && result.success) {
+              contactForm.reset();
+              openModal(contactModal, document.getElementById('close-contact-modal-btn'));
+            } else {
+              throw new Error(result.message || 'Submission failed');
+            }
+          } catch (err) {
+            if (contactError) {
+              contactError.textContent = 'Could not send right now. Please email directly at poojitnagaloti611@gmail.com.';
+              contactError.classList.remove('hidden');
+            }
+          } finally {
+            if (contactSubmitBtn) contactSubmitBtn.disabled = false;
+            if (contactSubmitLabel) contactSubmitLabel.textContent = 'Send transmission';
+          }
+        });
+
+        // Bind to shell's floating Ask AI button + Scroll Spy + Mobile Nav
+        document.addEventListener('DOMContentLoaded', () => {
+          const buttons = document.querySelectorAll('aside button, [aria-label="Ask AI"]');
+          buttons.forEach(btn => {
+            btn.addEventListener('click', openAiModal);
+          });
+
+          // Mobile / Tablet Navigation Drawer
+          const mobileBtn = document.getElementById('mobile-menu-btn');
+          const mobileMenu = document.getElementById('mobile-nav-menu');
+          const mobileIcon = document.getElementById('mobile-menu-icon');
+          if (mobileBtn && mobileMenu) {
+            mobileBtn.addEventListener('click', () => {
+              const isHidden = mobileMenu.classList.contains('hidden');
+              mobileMenu.classList.toggle('hidden', !isHidden);
+              mobileMenu.classList.toggle('flex', isHidden);
+              mobileBtn.setAttribute('aria-expanded', String(isHidden));
+              if (mobileIcon) mobileIcon.textContent = isHidden ? 'close' : 'menu';
+            });
+            document.querySelectorAll('.mobile-nav-link').forEach(link => {
+              link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileMenu.classList.remove('flex');
+                mobileBtn.setAttribute('aria-expanded', 'false');
+                if (mobileIcon) mobileIcon.textContent = 'menu';
+              });
+            });
+          }
+
+          // Scroll Spy for Navbar Active Highlight
+          const sectionIds = ['overview', 'about', 'skills', 'projects', 'experience', 'education', 'contact'];
+          const sections = sectionIds.map(id => document.getElementById(id)).filter(Boolean);
+          const navLinks = document.querySelectorAll('[data-nav-section]');
+
+          const setActiveNav = (activeId) => {
+            navLinks.forEach(link => {
+              const isMatch = link.getAttribute('data-nav-section') === activeId;
+              if (link.classList.contains('mobile-nav-link')) {
+                link.classList.toggle('bg-surface-container-high', isMatch);
+                link.classList.toggle('text-primary', isMatch);
+                link.classList.toggle('text-on-surface-variant', !isMatch);
+              } else {
+                link.classList.toggle('bg-surface-container-high', isMatch);
+                link.classList.toggle('text-primary', isMatch);
+                link.classList.toggle('text-on-surface-variant', !isMatch);
+                link.classList.toggle('hover:text-on-surface', !isMatch);
+                link.classList.toggle('hover:bg-surface-container-high/50', !isMatch);
+              }
+            });
+          };
+
+          const updateScrollSpy = () => {
+            const scrollPos = window.scrollY + 180;
+            const docBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 60;
+            if (docBottom) {
+              setActiveNav('contact');
+              return;
+            }
+            let current = 'overview';
+            for (const sec of sections) {
+              if (sec.offsetTop <= scrollPos) {
+                current = sec.id;
+              }
+            }
+            setActiveNav(current);
+          };
+
+          window.addEventListener('scroll', updateScrollSpy, { passive: true });
+          navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+              const targetId = link.getAttribute('data-nav-section');
+              if (targetId) setActiveNav(targetId);
+            });
+          });
+          updateScrollSpy();
+        });
+      })();
+    </script>
   </main>
-
-
-
-  <!--
-    - custom js link
-  -->
-  <script src="./assets/js/script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
+  <aside class="fixed bottom-6 right-6 md:bottom-8 md:right-8 z-40"><button
+      class="group flex items-center gap-space-xs bg-surface-container-low/90 hover:bg-surface-container-high backdrop-blur-xl border border-outline-variant/40 hover:border-outline/60 text-on-surface px-space-md py-space-sm rounded-full shadow-2xl transition-all duration-200 active:scale-95"
+      type="button"><span class="material-symbols-outlined text-[20px] text-primary">chat_bubble</span><span
+        class="font-label-code text-label-code text-primary uppercase font-medium">Ask AI</span><span
+        class="font-label-micro text-label-micro text-outline group-hover:text-on-surface-variant transition-colors ml-0.5">[⌘K]</span></button>
+  </aside>
 </body>
 
 </html>

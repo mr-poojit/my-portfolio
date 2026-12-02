@@ -1,0 +1,106 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  darkMode: "class",
+  content: [
+    "./index.html",
+    "./my-portfolio/**/*.html",
+    "./assets/**/*.js"
+  ],
+  theme: {
+    extend: {
+      colors: {
+        "surface-container-low": "#1c1b1b",
+        "tertiary-fixed-dim": "#cdc4c4",
+        "on-secondary-fixed-variant": "#464745",
+        "on-primary": "#2f3130",
+        "on-primary-fixed": "#1a1c1b",
+        "on-error-container": "#ffdad6",
+        "tertiary": "#ffffff",
+        "primary": "#ffffff",
+        "inverse-on-surface": "#313030",
+        "secondary-container": "#464745",
+        "surface-container": "#201f1f",
+        "secondary-fixed-dim": "#c7c6c4",
+        "on-secondary-container": "#b6b5b3",
+        "surface-bright": "#393939",
+        "outline": "#8e928f",
+        "primary-container": "#e2e3e1",
+        "error": "#ffb4ab",
+        "on-tertiary-fixed-variant": "#4b4545",
+        "surface-container-lowest": "#0e0e0e",
+        "on-secondary": "#30312f",
+        "primary-fixed-dim": "#c6c7c5",
+        "on-surface": "#e5e2e1",
+        "on-error": "#690005",
+        "surface": "#131313",
+        "inverse-primary": "#5d5f5d",
+        "primary-fixed": "#e2e3e1",
+        "on-background": "#e5e2e1",
+        "outline-variant": "#444846",
+        "on-secondary-fixed": "#1b1c1b",
+        "tertiary-fixed": "#eae0df",
+        "on-surface-variant": "#c4c7c5",
+        "surface-variant": "#353534",
+        "secondary": "#c7c6c4",
+        "on-primary-fixed-variant": "#454746",
+        "error-container": "#93000a",
+        "on-primary-container": "#636563",
+        "on-tertiary": "#342f2f",
+        "on-tertiary-container": "#696362",
+        "tertiary-container": "#eae0df",
+        "on-tertiary-fixed": "#1f1b1a",
+        "inverse-surface": "#e5e2e1",
+        "surface-tint": "#c6c7c5",
+        "background": "#131313",
+        "surface-container-high": "#2a2a2a",
+        "surface-dim": "#131313",
+        "secondary-fixed": "#e3e2e0",
+        "surface-container-highest": "#353534"
+      },
+      borderRadius: {
+        DEFAULT: "0.25rem",
+        lg: "0.5rem",
+        xl: "0.75rem",
+        full: "9999px"
+      },
+      spacing: {
+        gutter: "1.5rem",
+        "space-md": "1rem",
+        "gutter-mobile": "1rem",
+        margin: "4rem",
+        "space-xs": "0.25rem",
+        "margin-mobile": "1.25rem",
+        "space-sm": "0.5rem",
+        "space-lg": "2rem",
+        "space-xl": "4rem"
+      },
+      fontFamily: {
+        "display-hero-mobile": ["Space Grotesk", "sans-serif"],
+        "headline-md": ["Space Grotesk", "sans-serif"],
+        "headline-lg": ["Space Grotesk", "sans-serif"],
+        "label-micro": ["JetBrains Mono", "monospace"],
+        "body-lg": ["Space Grotesk", "sans-serif"],
+        "label-code": ["JetBrains Mono", "monospace"],
+        "headline-sm": ["Space Grotesk", "sans-serif"],
+        "headline-md-mobile": ["Space Grotesk", "sans-serif"],
+        "display-hero": ["Space Grotesk", "sans-serif"],
+        "body-md": ["Space Grotesk", "sans-serif"],
+        "headline-lg-mobile": ["Space Grotesk", "sans-serif"]
+      },
+      fontSize: {
+        "display-hero-mobile": ["40px", { lineHeight: "48px", letterSpacing: "-0.03em", fontWeight: "700" }],
+        "headline-md": ["32px", { lineHeight: "44px", letterSpacing: "-0.02em", fontWeight: "600" }],
+        "headline-lg": ["48px", { lineHeight: "60px", letterSpacing: "-0.03em", fontWeight: "600" }],
+        "label-micro": ["11px", { lineHeight: "16px", letterSpacing: "0.06em", fontWeight: "400" }],
+        "body-lg": ["18px", { lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "400" }],
+        "label-code": ["13px", { lineHeight: "20px", letterSpacing: "0.02em", fontWeight: "500" }],
+        "headline-sm": ["24px", { lineHeight: "34px", letterSpacing: "-0.01em", fontWeight: "500" }],
+        "headline-md-mobile": ["22px", { lineHeight: "30px", letterSpacing: "-0.01em", fontWeight: "600" }],
+        "display-hero": ["80px", { lineHeight: "96px", letterSpacing: "-0.04em", fontWeight: "700" }],
+        "body-md": ["15px", { lineHeight: "26px", letterSpacing: "0em", fontWeight: "400" }],
+        "headline-lg-mobile": ["28px", { lineHeight: "36px", letterSpacing: "-0.02em", fontWeight: "600" }]
+      }
+    }
+  },
+  plugins: []
+};
