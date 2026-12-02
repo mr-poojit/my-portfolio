@@ -50,11 +50,11 @@
           data-nav-section="contact" href="#contact">Contact</a>
       </nav>
       <div class="flex items-center gap-2 shrink-0">
-        <a href="./assets/docs/Poojit_AI_FullStack_Resume.pdf" download
-          class="h-9 px-3.5 rounded-full bg-primary text-black hover:bg-neutral-200 transition-colors flex items-center justify-center font-label-code text-xs font-semibold gap-1">
+        <button type="button" data-open-resume
+          class="h-9 px-3.5 rounded-full bg-primary text-black hover:bg-neutral-200 transition-colors flex items-center justify-center font-label-code text-xs font-semibold gap-1.5">
           <span>CV</span>
-          <span class="text-[10px]">↓</span>
-        </a>
+          <span class="material-symbols-outlined text-[15px]">description</span>
+        </button>
         <div class="w-px h-5 bg-outline-variant/40 mx-0.5"></div>
         <img alt="Poojit"
           class="w-8 h-8 rounded-full object-cover object-top border border-outline-variant/40 filter grayscale contrast-125"
@@ -282,13 +282,17 @@
                 workflows (LangGraph, FastAPI, FAISS)</strong>, comfortable working across engineering, design, and
               business teams to turn user needs into clear PRDs and high-impact products.
             </p>
-            <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+            <div class="flex flex-wrap items-center gap-3 sm:gap-4">
               <a class="group inline-flex items-center gap-3 bg-primary text-on-primary hover:bg-[#E6E6E6] font-body-md font-semibold px-6 py-3.5 rounded-full transition-all duration-300 shadow-xl active:scale-95"
                 href="#projects">
                 <span>Explore projects</span>
                 <span
                   class="font-label-code group-hover:translate-x-1 group-hover:-translate-y-0.5 transition-transform duration-200">↗</span>
               </a>
+              <button type="button" data-open-resume
+                class="inline-flex items-center gap-2 border border-white/20 hover:border-white/50 text-[#F2F2F0] hover:bg-white/[0.04] font-label-code text-label-code px-5 py-3.5 rounded-full transition-all duration-200">
+                <span>[ View / Download Resume ]</span>
+              </button>
               <a class="inline-flex items-center gap-2 border border-white/20 hover:border-white/50 text-[#F2F2F0] hover:bg-white/[0.04] font-label-code text-label-code px-5 py-3.5 rounded-full transition-all duration-200"
                 href="#contact">
                 <span>[ Initiate contact ]</span>
@@ -1323,8 +1327,7 @@
                   <a class="hover:text-white transition-colors" href="#skills">Skills</a>
                   <a class="hover:text-white transition-colors" href="#experience">Experience</a>
                   <a class="hover:text-white transition-colors" href="#education">Education</a>
-                  <a class="hover:text-white transition-colors" href="./assets/docs/Poojit_AI_FullStack_Resume.pdf"
-                    download>Resume</a>
+                  <button type="button" data-open-resume class="hover:text-white transition-colors text-left">Resume</button>
                   <a class="hover:text-white transition-colors" href="#contact">Contact</a>
                 </div>
               </div>
@@ -1556,12 +1559,49 @@ while (building) { listenToFounders(); talkToUsers(); refineBacklog(); deploy();
         </div>
       </div>
     </div>
-    <!-- Interactive script: Contact Form Popup, Ask AI (.env Serverless Endpoint + Resume Fallback), Scroll Spy & Mobile Nav -->
+    <!-- 10. RESUME VIEWER & DOWNLOAD MODAL -->
+    <div class="fixed inset-0 z-50 bg-black/85 backdrop-blur-md hidden items-center justify-center p-3 sm:p-6" id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+      <div class="bg-surface-container-low border border-white/20 rounded-2xl w-full max-w-4xl shadow-2xl overflow-hidden flex flex-col">
+        <div class="p-4 border-b border-white/10 flex flex-wrap items-center justify-between gap-3 bg-surface-container">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[18px] text-primary">description</span>
+            <span class="font-label-code text-xs text-primary font-bold uppercase tracking-wider" id="resume-modal-title">
+              RESUME // POOJIT JAGADEESH NAGALOTI
+            </span>
+          </div>
+          <div class="flex items-center gap-2">
+            <a class="inline-flex items-center gap-1.5 border border-white/20 hover:border-white/50 text-primary hover:bg-white/[0.05] font-label-code text-xs px-3 py-1.5 rounded-full transition-colors"
+              href="./assets/docs/Poojit_Jagadeesh_Nagaloti_PM_AI_Resume.pdf" target="_blank" rel="noopener noreferrer">
+              <span>Open</span>
+              <span>↗</span>
+            </a>
+            <a class="inline-flex items-center gap-1.5 bg-primary text-black hover:bg-neutral-200 font-label-code text-xs font-bold px-3.5 py-1.5 rounded-full transition-colors"
+              href="./assets/docs/Poojit_Jagadeesh_Nagaloti_PM_AI_Resume.pdf" download="Poojit_Jagadeesh_Nagaloti_Resume.pdf">
+              <span>Download PDF</span>
+              <span>↓</span>
+            </a>
+            <button aria-label="Close Resume" class="text-outline hover:text-white p-1 rounded transition-colors" id="close-resume-modal-btn" type="button">
+              <span class="material-symbols-outlined text-[20px]">close</span>
+            </button>
+          </div>
+        </div>
+        <div class="w-full bg-[#141414]">
+          <iframe class="w-full h-[65vh] sm:h-[75vh] border-0" data-src="./assets/docs/Poojit_Jagadeesh_Nagaloti_PM_AI_Resume.pdf#view=FitH" id="resume-pdf-frame" title="Poojit Jagadeesh Nagaloti Resume"></iframe>
+        </div>
+        <div class="px-4 py-2.5 bg-surface-container-lowest border-t border-white/5 font-label-micro text-[10px] text-outline text-center">
+          Previewing PDF inline · Use Open ↗ or Download PDF ↓ above if your browser prompts to save.
+        </div>
+      </div>
+    </div>
+
+    <!-- Interactive script: Contact Form Popup, Ask AI (.env Serverless Endpoint + Resume Fallback), Resume Modal, Scroll Spy & Mobile Nav -->
     <script>
       (function initPortfolioInteractions() {
         // Modal Helpers
         const aiModal = document.getElementById('ai-modal');
         const contactModal = document.getElementById('contact-success-modal');
+        const resumeModal = document.getElementById('resume-modal');
+        const resumeFrame = document.getElementById('resume-pdf-frame');
 
         const openModal = (modal, focusEl) => {
           if (!modal) return;
@@ -1577,13 +1617,24 @@ while (building) { listenToFounders(); talkToUsers(); refineBacklog(); deploy();
         };
 
         const openAiModal = () => openModal(aiModal, document.getElementById('ai-user-input'));
+        const openResumeModal = () => {
+          if (resumeFrame && !resumeFrame.getAttribute('src')) {
+            resumeFrame.setAttribute('src', resumeFrame.getAttribute('data-src') || '');
+          }
+          openModal(resumeModal, document.getElementById('close-resume-modal-btn'));
+        };
+
+        document.querySelectorAll('[data-open-resume]').forEach(btn => {
+          btn.addEventListener('click', openResumeModal);
+        });
 
         // Close handlers
         document.getElementById('close-ai-modal-btn')?.addEventListener('click', () => closeModal(aiModal));
         document.getElementById('close-contact-modal-x')?.addEventListener('click', () => closeModal(contactModal));
         document.getElementById('close-contact-modal-btn')?.addEventListener('click', () => closeModal(contactModal));
+        document.getElementById('close-resume-modal-btn')?.addEventListener('click', () => closeModal(resumeModal));
 
-        [aiModal, contactModal].forEach(modal => {
+        [aiModal, contactModal, resumeModal].forEach(modal => {
           modal?.addEventListener('click', (e) => {
             if (e.target === modal) closeModal(modal);
           });
@@ -1598,6 +1649,7 @@ while (building) { listenToFounders(); talkToUsers(); refineBacklog(); deploy();
           if (e.key === 'Escape') {
             closeModal(aiModal);
             closeModal(contactModal);
+            closeModal(resumeModal);
           }
         });
 
